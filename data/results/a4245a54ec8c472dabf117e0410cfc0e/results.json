@@ -1,0 +1,146 @@
+{
+    "result_id": "a4245a54ec8c472dabf117e0410cfc0e",
+    "selected_models": [
+        "MobileNetV2 U-Net",
+        "FCN-ResNet50",
+        "U-Net ResNet34",
+        "YOLOv8n",
+        "RetinaNet",
+        "SSD300"
+    ],
+    "successful_models": 6,
+    "predictions": {
+        "damage_type": {},
+        "damage_severity": {},
+        "fusion": {}
+    },
+    "detection": {
+        "YOLOv8n": [],
+        "RetinaNet": [
+            {
+                "label": "Crack",
+                "confidence": 0.4166531562805176,
+                "box": [
+                    165.989501953125,
+                    21.985166549682617,
+                    255.2835693359375,
+                    52.70819854736328
+                ]
+            },
+            {
+                "label": "Crack",
+                "confidence": 0.30793091654777527,
+                "box": [
+                    16.908248901367188,
+                    115.30884552001953,
+                    303.0330505371094,
+                    231.72042846679688
+                ]
+            },
+            {
+                "label": "Pothole",
+                "confidence": 0.2848161458969116,
+                "box": [
+                    165.989501953125,
+                    21.985166549682617,
+                    255.2835693359375,
+                    52.70819854736328
+                ]
+            }
+        ],
+        "SSD300": [
+            {
+                "label": "Crack",
+                "confidence": 0.6268859505653381,
+                "box": [
+                    27.464488983154297,
+                    119.73884582519531,
+                    298.1773376464844,
+                    250.7918701171875
+                ]
+            },
+            {
+                "label": "Crack",
+                "confidence": 0.45102444291114807,
+                "box": [
+                    167.2884063720703,
+                    20.41749382019043,
+                    264.4422302246094,
+                    53.85002136230469
+                ]
+            },
+            {
+                "label": "Pothole",
+                "confidence": 0.2909312844276428,
+                "box": [
+                    225.0765838623047,
+                    28.64904022216797,
+                    248.7737274169922,
+                    46.02007293701172
+                ]
+            }
+        ]
+    },
+    "segmentation": {
+        "MobileNetV2 U-Net": {
+            "damage_percentage": 0.5364662449285673,
+            "mask_url": "/api/results/a4245a54ec8c472dabf117e0410cfc0e/images/mask_0.png"
+        },
+        "FCN-ResNet50": {
+            "damage_percentage": 7.9777722229699854,
+            "mask_url": "/api/results/a4245a54ec8c472dabf117e0410cfc0e/images/mask_1.png"
+        },
+        "U-Net ResNet34": {
+            "damage_percentage": 7.860480319956929,
+            "mask_url": "/api/results/a4245a54ec8c472dabf117e0410cfc0e/images/mask_2.png"
+        }
+    },
+    "panels": [
+        {
+            "title": "Original",
+            "filename": "panel_0.png",
+            "url": "/api/results/a4245a54ec8c472dabf117e0410cfc0e/images/panel_0.png"
+        },
+        {
+            "title": "YOLOv8n · 0 boxes",
+            "filename": "panel_1.png",
+            "url": "/api/results/a4245a54ec8c472dabf117e0410cfc0e/images/panel_1.png"
+        },
+        {
+            "title": "RetinaNet · 3 boxes",
+            "filename": "panel_2.png",
+            "url": "/api/results/a4245a54ec8c472dabf117e0410cfc0e/images/panel_2.png"
+        },
+        {
+            "title": "SSD300 · 3 boxes",
+            "filename": "panel_3.png",
+            "url": "/api/results/a4245a54ec8c472dabf117e0410cfc0e/images/panel_3.png"
+        },
+        {
+            "title": "MobileNetV2 U-Net · 0.54% damage",
+            "filename": "panel_4.png",
+            "url": "/api/results/a4245a54ec8c472dabf117e0410cfc0e/images/panel_4.png"
+        },
+        {
+            "title": "FCN-ResNet50 · 7.98% damage",
+            "filename": "panel_5.png",
+            "url": "/api/results/a4245a54ec8c472dabf117e0410cfc0e/images/panel_5.png"
+        },
+        {
+            "title": "U-Net ResNet34 · 7.86% damage",
+            "filename": "panel_6.png",
+            "url": "/api/results/a4245a54ec8c472dabf117e0410cfc0e/images/panel_6.png"
+        }
+    ],
+    "timings_ms": {
+        "MobileNetV2 U-Net": 287.07,
+        "FCN-ResNet50": 761.9,
+        "U-Net ResNet34": 25.82,
+        "YOLOv8n": 107.79,
+        "RetinaNet": 1236.79,
+        "SSD300": 44.35
+    },
+    "analysis_ms": 6852.38,
+    "cache_reused": true,
+    "errors": {}
+}

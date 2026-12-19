@@ -1,0 +1,250 @@
+{
+    "Fusion/Model_Fusion/EfficientNetB0/efficientnet_fold_1.weights.h5": {
+        "size_bytes": 22614872,
+        "sha256": "2a0c5da7c0bca1adb4fae8e5a36f7f5d7974bb90f9acd832b6e86b0274d84748"
+    },
+    "Fusion/Model_Fusion/EfficientNetB0/efficientnet_fold_2.weights.h5": {
+        "size_bytes": 22614872,
+        "sha256": "dd9b63efc12c70bfd4bd81250794e08be9a8a2a57b9dfb640c9e8f7b9549eaf2"
+    },
+    "Fusion/Model_Fusion/EfficientNetB0/efficientnet_fold_3.weights.h5": {
+        "size_bytes": 22614872,
+        "sha256": "53b4755ccec7a45df8eacbc6b3dd56b25da13bcd5104cc1ef3cff9422bb9ad44"
+    },
+    "Fusion/Model_Fusion/EfficientNetB0/efficientnet_fold_4.weights.h5": {
+        "size_bytes": 22614872,
+        "sha256": "0861a32a40909a63d3ce7e9659615747fdf4bcee5968b63eb229972b9caf67c3"
+    },
+    "Fusion/Model_Fusion/EfficientNetB0/efficientnet_fold_5.weights.h5": {
+        "size_bytes": 22614872,
+        "sha256": "4fa56b3f2a1f7f2affa8687972527798575dfcc23a57b2cc7dbb438c40cdf05c"
+    },
+    "Fusion/Model_Fusion/MobileNetV2/mobilenetv2_fold_1.weights.h5": {
+        "size_bytes": 16542128,
+        "sha256": "750a85ce02f44db0af108141ffa9fcafa36e796e76ad19472bf89bc7f9210943"
+    },
+    "Fusion/Model_Fusion/MobileNetV2/mobilenetv2_fold_2.weights.h5": {
+        "size_bytes": 16542128,
+        "sha256": "ccd206e02d197bf222e3a54d4e41293f3166133a5cb85f8fe9b8a56a50c934bf"
+    },
+    "Fusion/Model_Fusion/MobileNetV2/mobilenetv2_fold_3.weights.h5": {
+        "size_bytes": 16542128,
+        "sha256": "b19ba53e16f13b8f566d5ed01c82a30ba368c2098bf9187d0f2a57affcfed6b4"
+    },
+    "Fusion/Model_Fusion/MobileNetV2/mobilenetv2_fold_4.weights.h5": {
+        "size_bytes": 16542128,
+        "sha256": "4bf741d0aef2cdb7911189f7535a6e04575c650d25ee821cb1f79416c82a3fa7"
+    },
+    "Fusion/Model_Fusion/MobileNetV2/mobilenetv2_fold_5.weights.h5": {
+        "size_bytes": 16542128,
+        "sha256": "f70e7e6f662b2284add3ad742d335e6bc518fd1025af8120f9115b04bc37fd3d"
+    },
+    "Fusion/Model_Fusion/ResNet50/resnet50_fold_1.weights.h5": {
+        "size_bytes": 139012256,
+        "sha256": "4a7aa83ddec34de46f9ba057b5872385466a2749a8fec89f127bf61e6e2b874b"
+    },
+    "Fusion/Model_Fusion/ResNet50/resnet50_fold_2.weights.h5": {
+        "size_bytes": 139012256,
+        "sha256": "3f479a9ad63d23fb28a58cd628257d1e40796db3ee138d386e0680a11f769c00"
+    },
+    "Fusion/Model_Fusion/ResNet50/resnet50_fold_3.weights.h5": {
+        "size_bytes": 139012256,
+        "sha256": "a248c5b561bd149d627626a3ff19043e3609a3c44ede2f0de2018ebfe60a4719"
+    },
+    "Fusion/Model_Fusion/ResNet50/resnet50_fold_4.weights.h5": {
+        "size_bytes": 139012256,
+        "sha256": "6da04d38ca60e18f001b00960f8d8c43efa97cffd233b20f6c4c21fb460dbfc6"
+    },
+    "Fusion/Model_Fusion/ResNet50/resnet50_fold_5.weights.h5": {
+        "size_bytes": 139012256,
+        "sha256": "8bbed4d79e7a0d4fa522c27e469abd196897b15c396f2a687f2ed9b1bcdd8efb"
+    },
+    "Fusion/feature_fusion_svm.joblib": {
+        "size_bytes": 48737354,
+        "sha256": "73fd08a2e87274dc23546e5065ac19d5b279ab9017a56e24db3bb96e41c8ea0d"
+    },
+    "Hoda_Final_Project_Models/Assignment1/Class_Labels.joblib": {
+        "size_bytes": 52,
+        "sha256": "2221e8231c6be02afc82e23de0aea467992bd0417b35002252b7ba31394f318e"
+    },
+    "Hoda_Final_Project_Models/Assignment1/Class_to_Index.joblib": {
+        "size_bytes": 58,
+        "sha256": "35c732de04577885d0bcf9bb11bde9d75b011dd64c10a98986399b749ece68ae"
+    },
+    "Hoda_Final_Project_Models/Assignment1/Final_Table_Results_CNN_2Layers_With_Dropout.keras": {
+        "size_bytes": 378152304,
+        "sha256": "15fbf7b49303a0956a2f94898641d9de48c87f09b36d093510281d6065c9b257"
+    },
+    "Hoda_Final_Project_Models/Assignment1/Final_Table_Results_CNN_2Layers_Without_Dropout.keras": {
+        "size_bytes": 378150132,
+        "sha256": "ec56d394e8cacb2a1b7d1e32cc83c3678116cb2ec75ab8f327fb94eb21b678cc"
+    },
+    "Hoda_Final_Project_Models/Assignment1/Final_Table_Results_LBP_ANN.joblib": {
+        "size_bytes": 136088,
+        "sha256": "d8f4a5307b55ab31d49ea9b9e17a042076e13439c90a8d1648e18e882cc0ca17"
+    },
+    "Hoda_Final_Project_Models/Assignment1/Final_Table_Results_LBP_KNN_Tuned.joblib": {
+        "size_bytes": 217844,
+        "sha256": "a6a26fcf6c5cd132c6bc3622b92674733aa04541d3f00d733da1a34164b71b12"
+    },
+    "Hoda_Final_Project_Models/Assignment1/Final_Table_Results_LBP_SVM_Tuned.joblib": {
+        "size_bytes": 111459,
+        "sha256": "1d90c31d94d52982b663c0193f7ee425c7a647332552a892b5a72de552da149c"
+    },
+    "Hoda_Final_Project_Models/Assignment1/Final_Table_Results_ORB_ANN.joblib": {
+        "size_bytes": 549960,
+        "sha256": "fbd3619eb65bc84ac2a3952a14ba1ba2bf959acf725c4deaaca4604903a8446d"
+    },
+    "Hoda_Final_Project_Models/Assignment1/Final_Table_Results_ORB_KNN_Tuned.joblib": {
+        "size_bytes": 523060,
+        "sha256": "02c91fa5b1797c03255d550b82668227327658877827f12351481104edb27d1d"
+    },
+    "Hoda_Final_Project_Models/Assignment1/Final_Table_Results_ORB_SVM_Tuned.joblib": {
+        "size_bytes": 425507,
+        "sha256": "1507700461e4c0d88e5675cd4d74410445782ae3807cac6f6fb67ffb38d9ea7a"
+    },
+    "Hoda_Final_Project_Models/Assignment1/LBP_SVM_Probability.joblib": {
+        "size_bytes": 111507,
+        "sha256": "7f0296825eb667500b9efab9727888ee5b7725c9d397e77b4e6a093f53a97d4d"
+    },
+    "Hoda_Final_Project_Models/Assignment1/LBP_Scaler.joblib": {
+        "size_bytes": 1207,
+        "sha256": "c7e8f2ad151947e6abe058c2553755bb5c6fa58e0a8624a41f8c2ff4f1bf5e3e"
+    },
+    "Hoda_Final_Project_Models/Assignment1/ORB_SVM_Probability.joblib": {
+        "size_bytes": 425555,
+        "sha256": "c73979d2df48e8bb4e4c209261e22209e978056b8201670adde74ea1019e5d33"
+    },
+    "Hoda_Final_Project_Models/Assignment1/ORB_Scaler.joblib": {
+        "size_bytes": 2119,
+        "sha256": "d1ebbe9603c4721ed077f9acc3617241723b397e4805799d8a23337a12a3035f"
+    },
+    "Hoda_Final_Project_Models/Assignment2/Final_Model_Test_Set_EfficientNetB0_T3.2_FineTuned_Best.weights.h5": {
+        "size_bytes": 22614872,
+        "sha256": "a2ecb1437e0c299d051607f5188fcc943672d5c99fe06d3db5c38aa8bdc4bb83"
+    },
+    "Hoda_Final_Project_Models/Assignment2/FineTuning_After_Improvement_EfficientNetB0_Augmented_Best_Model.weights.h5": {
+        "size_bytes": 22614872,
+        "sha256": "b35256a4bfabbf040fba0bfe51d0154b2aadc9136ff743c9ffcb04e860e53c93"
+    },
+    "Hoda_Final_Project_Models/Assignment2/FineTuning_Before_Improvement_EfficientNetB0_FineTuned_Best_Model.weights.h5": {
+        "size_bytes": 22614872,
+        "sha256": "8bbdd2dad99614adbd78d044ecd2cf0c1467edfd17d2f657e6fc39151992a085"
+    },
+    "Hoda_Final_Project_Models/Assignment2/Improved_Model_5Fold_CV_All_Folds.zip": {
+        "size_bytes": 80666239,
+        "sha256": "e49423ad7fadd61b059bcbd7a662f3a656290dfc8d56b862a502314aeaf84d5c"
+    },
+    "Hoda_Final_Project_Models/Assignment2/Transfer_Learning_EfficientNetB0_Best_Model.weights.h5": {
+        "size_bytes": 16869208,
+        "sha256": "43a7fd899032c41838ff9d2712c9af923bd22934ee13c0e8ecbd21f378820f02"
+    },
+    "Hoda_Final_Project_Models/Assignment2/UNet_Best_Model.pth": {
+        "size_bytes": 97921651,
+        "sha256": "8806bd8ddc7d9db7a1836fd3e94c1da3143949e95063aeb05b8f288de2c95d60"
+    },
+    "Hoda_Final_Project_Models/Assignment2/ssd300_best.pth": {
+        "size_bytes": 96080258,
+        "sha256": "2951a149334e6f2ec57c16b3ac34b887b3c58d5b313bc017161802634722f3de"
+    },
+    "Joud_Final_Project_Models/Joud_Segmentation_Final_Results.zip": {
+        "size_bytes": 56433622,
+        "sha256": "58d7543f727165fe19fc5b6d82a03e37b2ed2face07e69c3efa2de99926eaed0"
+    },
+    "Joud_Final_Project_Models/Joud_YOLOv8n_Final-2.pt": {
+        "size_bytes": 6479466,
+        "sha256": "fd62512eb9d11b4bfa952a5ab7b974b97ebbf7302fb66bdf52065651afdfb2e4"
+    },
+    "Joud_Final_Project_Models/joud_assignment1_models.zip": {
+        "size_bytes": 276463696,
+        "sha256": "4fc86fb6fdc44a3dad81b87ed38908f11885b706f424bb2a1fde172f94e11f0e"
+    },
+    "Joud_Final_Project_Models/joud_svm_with_probabilities.joblib": {
+        "size_bytes": 64450637,
+        "sha256": "c23bcbf5a45eef201e0f108848532c580ccae0311e6aa00440577c2d6aa532eb"
+    },
+    "Joud_Final_Project_Models/resnet50_fine_tuning_best.weights.h5": {
+        "size_bytes": 210356832,
+        "sha256": "0e037744daa33dfc5fe2408301811803c651341964ae041a7e4ee01eada4e142"
+    },
+    "Joud_Final_Project_Models/resnet50_improved_best.weights.h5": {
+        "size_bytes": 139012256,
+        "sha256": "86d88b7f959ee120f0dfc5aa461ddf59fbe2cca18412bd3f40c2b631b6708306"
+    },
+    "Joud_Final_Project_Models/resnet50_transfer_best.keras": {
+        "size_bytes": 95089492,
+        "sha256": "98f6fa0f2f8f89d657538bc7d807be6a2794c03266aafff8b9f06961bd93594d"
+    },
+    "Lama_Final_Project_Models/Assignment1/cnn_dropout.keras": {
+        "size_bytes": 88752297,
+        "sha256": "8ee888def150240f925863ff9744cc4817a22fff7f9bd1be312b524f5461c403"
+    },
+    "Lama_Final_Project_Models/Assignment1/cnn_no_dropout.keras": {
+        "size_bytes": 88750131,
+        "sha256": "549eb1d9871daa0720e386043b097edfeda0fd531cb2a442fdf0917ed36ce384"
+    },
+    "Lama_Final_Project_Models/Assignment1/hog_ann_es_model.keras": {
+        "size_bytes": 53268091,
+        "sha256": "26a88615f760a8819d910a6ec7037e1948e90cf145529cf1096619505cbdb400"
+    },
+    "Lama_Final_Project_Models/Assignment1/hog_knn_final.joblib": {
+        "size_bytes": 1245492804,
+        "sha256": "f3dbb4f6811b29b653f97e460224acacea33de799314c0fc52f9065be6cae301"
+    },
+    "Lama_Final_Project_Models/Assignment1/hog_scaler.joblib": {
+        "size_bytes": 830919,
+        "sha256": "482a47beb171d9e8843f226d948ed548a34b9dd8d3296fc9ff9fd6d1b8727fe8"
+    },
+    "Lama_Final_Project_Models/Assignment1/hog_svm_final.joblib": {
+        "size_bytes": 1175588307,
+        "sha256": "950923216a7427b013b2f045ca65c46d8b23040449a6ce058b1afc26ac3fa0f8"
+    },
+    "Lama_Final_Project_Models/Assignment1/hog_svm_probability.joblib": {
+        "size_bytes": 1175588355,
+        "sha256": "103b7d04b050332496dec62264a460bedb854ecaf9db62bf351ea1f5423d51f2"
+    },
+    "Lama_Final_Project_Models/Assignment1/sift_ann_es_model.keras": {
+        "size_bytes": 325237,
+        "sha256": "5e674b9843208f285d75b5a118514830beebe8af2cd795649a714c8a0a4ce097"
+    },
+    "Lama_Final_Project_Models/Assignment1/sift_knn_final.joblib": {
+        "size_bytes": 2340804,
+        "sha256": "e49ecaac670f2448cb112f012bc64bc2dc659f048410ab0e8041698d68827ce8"
+    },
+    "Lama_Final_Project_Models/Assignment1/sift_scaler.joblib": {
+        "size_bytes": 3687,
+        "sha256": "014b52faccabb5d7c541531eaacc701ea20ba0108c32d21bfd555e5aadd25667"
+    },
+    "Lama_Final_Project_Models/Assignment1/sift_svm_final.joblib": {
+        "size_bytes": 3714883,
+        "sha256": "93f91d752c0b01c977d0422919ee976412d618c26957ff15d2250f7c4840f91b"
+    },
+    "Lama_Final_Project_Models/Assignment1/sift_svm_probability.joblib": {
+        "size_bytes": 3714931,
+        "sha256": "51cf0f05c21f47b23376b94235d86012f170d346343bf9db37614480561fe786"
+    },
+    "Lama_Final_Project_Models/Assignment2/best_fcn.pth": {
+        "size_bytes": 132119807,
+        "sha256": "22060e92095a239ede71a2bf546390bc4f1b46c97294212ca5ac19f80ccc024d"
+    },
+    "Lama_Final_Project_Models/Assignment2/best_retinanet.pth": {
+        "size_bytes": 129293962,
+        "sha256": "b336f7d61fe7005ca95dafe1323e3237394c02a968dd79a7f28b8be430945c9b"
+    },
+    "Lama_Final_Project_Models/Assignment2/final_model_v3.keras": {
+        "size_bytes": 16696805,
+        "sha256": "84f541407eb3da80e0f02c54dd12fb2642d2e7961f16daf89d2084e94c01d658"
+    },
+    "Lama_Final_Project_Models/Assignment2/fine_tuning_v3.keras": {
+        "size_bytes": 19226159,
+        "sha256": "fb3f223b4f5fb94bcd81eb89390d415756b8080dc33ad1d5a6ac8e11ac157001"
+    },
+    "Lama_Final_Project_Models/Assignment2/improved_model_v3.keras": {
+        "size_bytes": 16691070,
+        "sha256": "a3525540853716b35daad9e4c229d914479d9c46dde268e2363d2b9c7fe59e42"
+    },
+    "Lama_Final_Project_Models/Assignment2/transfer_learning_v3.keras": {
+        "size_bytes": 9661813,
+        "sha256": "773af247ef5c1488442147a17281f4ed6a0e93e00dc664f7b2f1b4d83f012b8e"
+    }
+}

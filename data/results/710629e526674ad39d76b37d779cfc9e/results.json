@@ -1,0 +1,75 @@
+{
+    "result_id": "710629e526674ad39d76b37d779cfc9e",
+    "selected_models": [
+        "RetinaNet"
+    ],
+    "successful_models": 1,
+    "predictions": {
+        "damage_type": {},
+        "damage_severity": {},
+        "fusion": {}
+    },
+    "detection": {
+        "RetinaNet": [
+            {
+                "label": "Crack",
+                "confidence": 0.4001946449279785,
+                "box": [
+                    215.90394592285156,
+                    106.62825012207031,
+                    309.2840881347656,
+                    190.6255645751953
+                ]
+            },
+            {
+                "label": "Crack",
+                "confidence": 0.3535127639770508,
+                "box": [
+                    266.8422546386719,
+                    189.8277587890625,
+                    448.06585693359375,
+                    383.1370849609375
+                ]
+            },
+            {
+                "label": "Pothole",
+                "confidence": 0.26733139157295227,
+                "box": [
+                    285.23138427734375,
+                    200.48887634277344,
+                    445.1781921386719,
+                    282.1112976074219
+                ]
+            },
+            {
+                "label": "Crack",
+                "confidence": 0.2616148889064789,
+                "box": [
+                    279.42816162109375,
+                    236.83358764648438,
+                    334.18902587890625,
+                    297.2778015136719
+                ]
+            }
+        ]
+    },
+    "segmentation": {},
+    "panels": [
+        {
+            "title": "Original",
+            "filename": "panel_0.png",
+            "url": "/api/results/710629e526674ad39d76b37d779cfc9e/images/panel_0.png"
+        },
+        {
+            "title": "RetinaNet · 4 boxes",
+            "filename": "panel_1.png",
+            "url": "/api/results/710629e526674ad39d76b37d779cfc9e/images/panel_1.png"
+        }
+    ],
+    "timings_ms": {
+        "RetinaNet": 2221.14
+    },
+    "analysis_ms": 3170.69,
+    "cache_reused": true,
+    "errors": {}
+}

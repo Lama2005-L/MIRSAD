@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>MIRSAD | Inspect</title>
+
+    <link rel="icon"
+          href="/static/images/logo.svg"
+          type="image/svg+xml">
+
+    <link rel="stylesheet"
+          href="/static/css/style.css">
+
+    <link rel="stylesheet"
+          href="/static/css/inspect.css">
+</head>
+
+<body class="inspect-page">
+
+    <!-- Navigation Bar -->
+
+    <header class="navbar">
+
+        <a href="/" class="brand">
+            <img src="/static/images/logo.svg"
+                 alt="MIRSAD Logo">
+            <span>MIRSAD</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="/">Home</a>
+            <a href="/inspect" class="active">Inspect</a>
+            <a href="/results">Results</a>
+            <a href="/about">About</a>
+        </nav>
+
+    </header>
+
+    <!-- Page Header -->
+
+    <section class="inspect-banner">
+
+        <div class="banner-content">
+
+            <div class="breadcrumb">
+                MIRSAD / INSPECT
+            </div>
+
+            <h1>Inspection Studio</h1>
+
+            <p>
+                Explore the road. Uncover the details.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Inspection Workspace -->
+
+    <main class="inspection-workspace">
+
+        <form id="inspectionForm"
+              enctype="multipart/form-data">
+
+            <div class="inspection-grid">
+
+                <!-- Upload Image -->
+
+                <section class="studio-card image-card">
+
+                    <div class="card-heading">
+                        <span class="step-number">01</span>
+
+                        <div>
+                            <h2>Road Image</h2>
+                            <p>Upload an image for inspection.</p>
+                        </div>
+                    </div>
+
+                    <input
+                        type="file"
+                        id="imageInput"
+                        name="image"
+                        accept="image/jpeg,image/png"
+                        hidden
+                    >
+
+                    <div class="upload-zone" id="uploadZone">
+
+                        <svg viewBox="0 0 24 24"
+                             class="upload-icon"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.5">
+
+                            <path d="M7 18H6a4 4 0 0 1
+                            0-8 6 6 0 0 1 11.5-2
+                            A5 5 0 0 1 18 18h-1"/>
+
+                            <path d="M12 20V11
+                            M8 15l4-4 4 4"/>
+
+                        </svg>
+
+                        <h3>Drop your road image here</h3>
+
+                        <p>or browse files from your device</p>
+
+                        <button type="button"
+                                id="browseButton"
+                                class="browse-button">
+                            Browse Files
+                        </button>
+
+                        <span class="file-requirements">
+                            JPG or PNG · Maximum 10 MB
+                        </span>
+
+                    </div>
+
+                    <!-- Uploaded Image Preview -->
+
+                    <div id="previewContainer"
+                         class="preview-container"
+                         hidden>
+
+                        <img id="imagePreview"
+                             alt="Uploaded road image">
+
+                        <div class="image-information">
+
+                            <div>
+                                <strong id="imageName"></strong>
+                                <span id="imageDetails"></span>
+                            </div>
+
+                            <button type="button"
+                                    id="changeImage"
+                                    class="secondary-button">
+                                Change Image
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <div id="imageError"
+                         class="error-message"
+                         role="alert"
+                         hidden>
+                    </div>
+
+                </section>
+
+                <!-- Task Selection -->
+
+                <section class="studio-card task-card">
+
+                    <div class="card-heading">
+                        <span class="step-number">02</span>
+
+                        <div>
+                            <h2>Inspection Settings</h2>
+                            <p>Choose one or more tasks.</p>
+                        </div>
+                    </div>
+
+                    <div class="task-list">
+
+                        <label class="task-option">
+
+                            <input type="checkbox"
+                                   class="task-checkbox"
+                                   value="damage_type">
+
+                            <span class="task-symbol">01</span>
+
+                            <span class="task-text">
+                                <strong>Damage Type</strong>
+                                <small>
+                                    Identify the type of road damage
+                                </small>
+                            </span>
+
+                        </label>
+
+                        <label class="task-option">
+
+                            <input type="checkbox"
+                                   class="task-checkbox"
+                                   value="damage_severity">
+
+                            <span class="task-symbol">02</span>
+
+                            <span class="task-text">
+                                <strong>Damage Severity</strong>
+                                <small>
+                                    Assess the level of damage
+                                </small>
+                            </span>
+
+                        </label>
+
+                        <label class="task-option">
+
+                            <input type="checkbox"
+                                   class="task-checkbox"
+                                   value="detection">
+
+                            <span class="task-symbol">03</span>
+
+                            <span class="task-text">
+                                <strong>Object Detection</strong>
+                                <small>
+                                    Locate damage with bounding boxes
+                                </small>
+                            </span>
+
+                        </label>
+
+                        <label class="task-option">
+
+                            <input type="checkbox"
+                                   class="task-checkbox"
+                                   value="segmentation">
+
+                            <span class="task-symbol">04</span>
+
+                            <span class="task-text">
+                                <strong>Segmentation</strong>
+                                <small>
+                                    Identify damaged pixels
+                                </small>
+                            </span>
+
+                        </label>
+
+                        <label class="task-option">
+
+                            <input type="checkbox"
+                                   class="task-checkbox"
+                                   value="fusion">
+
+                            <span class="task-symbol">05</span>
+
+                            <span class="task-text">
+                                <strong>Fusion</strong>
+                                <small>
+                                    Combine features and predictions
+                                </small>
+                            </span>
+
+                        </label>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+            <!-- Model Selection -->
+
+            <section class="studio-card models-card">
+
+                <div class="models-header">
+
+                    <div class="card-heading">
+
+                        <span class="step-number">03</span>
+
+                        <div>
+                            <h2>Model Selection</h2>
+                            <p>
+                                Select the models you want to run.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="selection-actions">
+
+                        <button type="button"
+                                id="selectAllModels">
+                            Select All
+                        </button>
+
+                        <button type="button"
+                                id="clearAllModels">
+                            Clear
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <div id="modelContainer">
+
+                    <div class="empty-models">
+
+                        <h3>No tasks selected</h3>
+
+                        <p>
+                            Choose an inspection task to explore
+                            its available models.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Inspection Summary -->
+
+            <section class="inspection-summary">
+
+                <div>
+
+                    <h3>Inspection Configuration</h3>
+
+                    <p id="selectionSummary">
+                        0 tasks selected · 0 models selected
+                    </p>
+
+                </div>
+
+                <button type="submit"
+                        id="runInspection"
+                        class="run-button"
+                        disabled>
+
+                    Run Inspection
+                    <span>&#8594;</span>
+
+                </button>
+
+            </section>
+
+            <div id="inspectionError"
+                 class="error-message"
+                 role="alert"
+                 hidden>
+            </div>
+
+        </form>
+
+    </main>
+
+    <!-- Loading Screen -->
+
+    <div id="loadingOverlay"
+         class="loading-overlay"
+         role="status"
+         aria-live="polite"
+         hidden>
+
+        <div class="loading-card">
+
+            <img src="/static/images/logo.svg"
+                 alt="MIRSAD">
+
+            <div class="loading-spinner"></div>
+
+            <h2>Inspection in Progress</h2>
+
+            <p>
+                Our models are examining your road image.
+            </p>
+
+            <span>
+                Processing time depends on the selected models.
+            </span>
+
+        </div>
+
+    </div>
+
+    <footer class="site-footer">
+
+        <span>MIRSAD</span>
+
+        <p>
+            King Abdulaziz University · Artificial Intelligence II
+        </p>
+
+        <small>For educational use only.</small>
+
+    </footer>
+
+    <script src="/static/js/inspect.js"></script>
+
+</body>
+
+</html>

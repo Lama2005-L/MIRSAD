@@ -1,0 +1,74 @@
+{
+    "result_id": "c5cde436fdc94d93a3cb57cfb39afea0",
+    "selected_models": [
+        "Lama CNN without Dropout",
+        "Lama CNN with Dropout",
+        "Lama HOG KNN",
+        "Lama HOG SVM",
+        "Lama HOG ANN",
+        "Lama SIFT KNN",
+        "Lama SIFT SVM",
+        "Lama SIFT ANN"
+    ],
+    "successful_models": 8,
+    "predictions": {
+        "damage_type": {},
+        "damage_severity": {
+            "Lama CNN without Dropout": {
+                "label": "Minor_Damage",
+                "confidence": 0.8982275128364563
+            },
+            "Lama CNN with Dropout": {
+                "label": "Major_Damage",
+                "confidence": 0.5479550361633301
+            },
+            "Lama HOG KNN": {
+                "label": "Minor_Damage",
+                "confidence": 0.5454545454545454
+            },
+            "Lama HOG SVM": {
+                "label": "Minor_Damage",
+                "confidence": 0.4778466063489766
+            },
+            "Lama HOG ANN": {
+                "label": "Major_Damage",
+                "confidence": 1.0
+            },
+            "Lama SIFT KNN": {
+                "label": "Major_Damage",
+                "confidence": 0.8888888888888888
+            },
+            "Lama SIFT SVM": {
+                "label": "Major_Damage",
+                "confidence": 0.7480046488497392
+            },
+            "Lama SIFT ANN": {
+                "label": "Major_Damage",
+                "confidence": 0.9947158694267273
+            }
+        },
+        "fusion": {}
+    },
+    "detection": {},
+    "segmentation": {},
+    "panels": [
+        {
+            "title": "Original",
+            "filename": "panel_0.png",
+            "url": "/api/results/c5cde436fdc94d93a3cb57cfb39afea0/images/panel_0.png"
+        }
+    ],
+    "timings_ms": {
+        "Lama CNN without Dropout": 82.07,
+        "Lama CNN with Dropout": 47.69,
+        "Lama HOG KNN": 1366.16,
+        "Lama HOG SVM": 835.29,
+        "Lama HOG ANN": 224.53,
+        "Lama SIFT KNN": 90.32,
+        "Lama SIFT SVM": 83.13,
+        "Lama SIFT ANN": 87.31
+    },
+    "analysis_ms": 9555.1,
+    "cache_reused": true,
+    "errors": {}
+}

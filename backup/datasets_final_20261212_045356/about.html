@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="About MIRSAD, an AI-based road condition analysis project." name="description"/>
+<title>MIRSAD | About</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="{{ url_for('static', filename='css/about.css') }}" rel="stylesheet"/>
+<link href="{{ url_for('static', filename='css/mirsad-footer.css') }}" rel="stylesheet"/></head>
+<body>
+<!-- Shared MIRSAD navigation -->
+<header class="site-header">
+<nav aria-label="Main navigation" class="navigation">
+<a aria-label="MIRSAD home" class="brand" href="/">
+<svg aria-hidden="true" class="brand-icon" viewbox="0 0 48 48">
+<path d="M5 43 L17 5 H31 L43 43" fill="none" stroke="#172733" stroke-width="4"></path>
+<path d="M24 8 V43" stroke="#B94436" stroke-dasharray="7 5" stroke-width="3"></path>
+</svg>
+<span>MIRSAD</span>
+</a>
+<div class="nav-links">
+<a href="/">Home</a>
+<a href="/inspect">Inspect</a>
+<a href="/results">Results</a>
+<a aria-current="page" class="active" href="/about">About</a>
+</div>
+</nav>
+</header>
+<section class="about-hero">
+<div aria-hidden="true" class="road-motif"></div>
+<div class="hero-content">
+<span class="eyebrow">PROJECT INFORMATION</span>
+<h1>About MIRSAD</h1>
+</div>
+<a class="hero-action" href="/inspect">Start Inspection <span aria-hidden="true">→</span></a>
+</section>
+<main class="about-container">
+<!-- Project overview -->
+<section class="content-section" id="overview">
+<div class="section-heading">
+<span class="section-kicker">01 / OVERVIEW</span>
+<h2>Project Overview</h2>
+</div>
+<div class="overview-card">
+<p>MIRSAD is an AI-powered road inspection platform that uses computer vision and deep learning to analyze road images. It combines damage classification, severity assessment, object detection, image segmentation, and model fusion to identify road defects, locate damaged areas, and provide a clearer understanding of road conditions. The platform brings multiple AI models and experimental results together in one unified interface.</p>
+</div>
+</section>
+<!-- Datasets -->
+<section class="content-section" id="datasets">
+<div class="section-heading">
+<span class="section-kicker">02 / DATA</span>
+<h2>Datasets</h2>
+<p>Four datasets support damage classification, object detection, and image segmentation.</p>
+</div>
+<div class="dataset-grid">
+<article class="info-card dataset-card">
+<div class="dataset-icon">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+<rect height="18" rx="3" width="18" x="3" y="3"></rect>
+<circle cx="8" cy="8" r="2"></circle>
+<path d="m3 17 6-6 4 4 3-3 5 5"></path>
+</svg>
+</div>
+<h3>Multiclass Road Surface Damage</h3>
+<p class="dataset-task">Damage type classification</p>
+<div class="dataset-total">
+            1,256
+            <small>Cleaned images</small>
+</div>
+<div class="distribution-heading">
+            Image classes
+        </div>
+<ul class="class-list"><li><span>Crack</span><strong>431</strong></li><li><span>Pothole</span><strong>343</strong></li><li><span>Surface Erosion</span><strong>482</strong></li></ul>
+<div class="dataset-split">
+<div class="distribution-heading">Dataset split</div>
+<div class="split-grid">
+<div>
+<span>Training</span>
+<strong>1,004</strong>
+</div>
+<div>
+<span>Validation</span>
+<strong>126</strong>
+</div>
+<div>
+<span>Testing</span>
+<strong>126</strong>
+</div>
+</div>
+</div>
+<div class="dataset-source">
+<a class="source-link" href="https://data.mendeley.com/datasets/697w4jkr2x/1" rel="noopener noreferrer" target="_blank">Dataset source ↗</a>
+</div>
+</article>
+<article class="info-card dataset-card">
+<div class="dataset-icon">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+<path d="M4 19a9 9 0 1 1 16 0"></path>
+<path d="m12 14 5-5"></path>
+<circle cx="12" cy="14" r="1"></circle>
+</svg>
+</div>
+<h3>PavementSense</h3>
+<p class="dataset-task">Damage severity classification</p>
+<div class="dataset-total">
+            2,855
+            <small>Original images</small>
+</div>
+<div class="distribution-heading">
+            Image classes
+        </div>
+<ul class="class-list"><li><span>Major Damage</span><strong>1,907</strong></li><li><span>Minor Damage</span><strong>354</strong></li><li><span>Normal</span><strong>594</strong></li></ul>
+<div class="dataset-source">
+<a class="source-link" href="https://data.mendeley.com/datasets/64spkbzxfw/1" rel="noopener noreferrer" target="_blank">Dataset source ↗</a>
+</div>
+</article>
+<article class="info-card dataset-card">
+<div class="dataset-icon">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+<path d="M8 3H3v5M16 3h5v5M21 16v5h-5M3 16v5h5"></path>
+<rect height="8" rx="1" width="8" x="8" y="8"></rect>
+</svg>
+</div>
+<h3>Road Damage Dataset</h3>
+<p class="dataset-task">Object detection</p>
+<div class="dataset-total">
+            2,004
+            <small>Cleaned images</small>
+</div>
+<div class="distribution-heading">
+            Annotated objects
+        </div>
+<ul class="class-list"><li><span>Pothole</span><strong>1,257</strong></li><li><span>Crack</span><strong>2,509</strong></li><li><span>Manhole</span><strong>954</strong></li></ul>
+<div class="dataset-split">
+<div class="distribution-heading">Dataset split</div>
+<div class="split-grid">
+<div>
+<span>Training</span>
+<strong>1,604</strong>
+</div>
+<div>
+<span>Validation</span>
+<strong>200</strong>
+</div>
+<div>
+<span>Testing</span>
+<strong>200</strong>
+</div>
+</div>
+</div>
+<div class="dataset-source">
+<a class="source-link" href="https://www.kaggle.com/datasets/lorenzoarcioni/road-damage-dataset-potholes-cracks-and-manholes" rel="noopener noreferrer" target="_blank">Dataset source ↗</a>
+</div>
+</article>
+<article class="info-card dataset-card">
+<div class="dataset-icon">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24">
+<path d="m12 3 10 5-10 5L2 8z"></path>
+<path d="m2 12 10 5 10-5"></path>
+<path d="m2 16 10 5 10-5"></path>
+</svg>
+</div>
+<h3>Pothole Mix</h3>
+<p class="dataset-task">Image segmentation</p>
+<div class="dataset-total">
+            4,333
+            <small>Cleaned images with masks</small>
+</div>
+<div class="distribution-heading">
+            Mask classes
+        </div>
+<ul class="class-list"><li><span>Pothole</span><strong></strong></li><li><span>Crack</span><strong></strong></li><li><span>Background</span><strong></strong></li></ul>
+<div class="dataset-split">
+<div class="distribution-heading">Dataset split</div>
+<div class="split-grid">
+<div>
+<span>Training</span>
+<strong>3,339</strong>
+</div>
+<div>
+<span>Validation</span>
+<strong>496</strong>
+</div>
+<div>
+<span>Testing</span>
+<strong>498</strong>
+</div>
+</div>
+</div>
+<div class="dataset-source">
+<a class="source-link" href="https://data.mendeley.com/datasets/kfth5g2xk3/2" rel="noopener noreferrer" target="_blank">Dataset source ↗</a>
+</div>
+</article>
+</div>
+</section>
+<!-- Models -->
+<section class="content-section" id="models">
+<div class="section-heading">
+<span class="section-kicker">03 / METHODS</span>
+<h2>AI Models</h2>
+</div>
+<div class="model-grid">
+<article class="info-card model-card">
+<div aria-hidden="true" class="model-icon">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24">
+<rect height="7" rx="1.5" width="7" x="3" y="3"></rect>
+<rect height="7" rx="1.5" width="7" x="14" y="3"></rect>
+<rect height="7" rx="1.5" width="7" x="3" y="14"></rect>
+<rect height="7" rx="1.5" width="7" x="14" y="14"></rect>
+</svg>
+</div>
+<h3>Classification</h3>
+<p class="model-subtitle">Damage type and severity</p>
+<ul>
+<li>MobileNetV2</li>
+<li>EfficientNetB0</li>
+<li>ResNet50</li>
+<li>CNN with and without Dropout</li>
+<li>HOG, Gabor, LBP, ORB and SIFT features</li>
+<li>KNN, SVM and ANN classifiers</li>
+</ul>
+</article>
+<article class="info-card model-card">
+<div aria-hidden="true" class="model-icon">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24">
+<path d="M8 3H5a2 2 0 0 0-2 2v3"></path>
+<path d="M16 3h3a2 2 0 0 1 2 2v3"></path>
+<path d="M21 16v3a2 2 0 0 1-2 2h-3"></path>
+<path d="M3 16v3a2 2 0 0 0 2 2h3"></path>
+<circle cx="12" cy="12" r="3.5"></circle>
+</svg>
+</div>
+<h3>Object Detection</h3>
+<p class="model-subtitle">Damage localization</p>
+<ul>
+<li>YOLOv8n</li>
+<li>RetinaNet (ResNet50-FPN)</li>
+<li>SSD300 (VGG16)</li>
+</ul>
+</article>
+<article class="info-card model-card">
+<div aria-hidden="true" class="model-icon">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24">
+<path d="M4 5.5 9 3l5 2 6-1v15l-5 2-5-2-6 1z"></path>
+<path d="m9 3v16m6-14v16"></path>
+</svg>
+</div>
+<h3>Image Segmentation</h3>
+<p class="model-subtitle">Pixel-level damage masks</p>
+<ul>
+<li>FCN-ResNet50</li>
+<li>MobileNetV2 U-Net</li>
+<li>U-Net ResNet34</li>
+</ul>
+</article>
+<article class="info-card model-card">
+<div aria-hidden="true" class="model-icon">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24">
+<circle cx="6" cy="5" r="2"></circle>
+<circle cx="6" cy="19" r="2"></circle>
+<circle cx="18" cy="12" r="2.5"></circle>
+<path d="M8 5h2a4 4 0 0 1 4 4v.5"></path>
+<path d="M8 19h2a4 4 0 0 0 4-4v-.5"></path>
+</svg>
+</div>
+<h3>Model Fusion</h3>
+<p class="model-subtitle">Combined prediction approaches</p>
+<ul>
+<li>Feature Fusion</li>
+<li>Model Fusion</li>
+</ul>
+</article>
+</div>
+</section>
+<!-- Experimental Results -->
+<section class="content-section" id="results">
+<div class="section-heading">
+<span class="section-kicker">RESULTS</span>
+<h2>Experimental Results</h2>
+</div>
+<!-- CLASSIFICATION -->
+<article class="result-panel">
+<div class="result-panel-heading">
+<h3>Classification</h3>
+</div>
+<h4 class="results-subtitle">Damage Type</h4>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Model</th>
+<th>Accuracy</th>
+<th>Precision</th>
+<th>Recall</th>
+<th>F1-score</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>MobileNetV2</td><td>88.10%</td><td>88.32%</td><td>88.10%</td><td>88.13%</td></tr>
+<tr><td>EfficientNetB0</td><td>86.51%</td><td>86.39%</td><td>86.24%</td><td>86.30%</td></tr>
+<tr><td>ResNet50</td><td>88.10%</td><td>88.71%</td><td>87.97%</td><td>88.26%</td></tr>
+<tr><td>HOG - KNN</td><td>37.30%</td><td>25.60%</td><td>35.79%</td><td>25.29%</td></tr>
+<tr><td>HOG - SVM</td><td>65.08%</td><td>67.34%</td><td>65.75%</td><td>66.42%</td></tr>
+<tr><td>HOG - ANN</td><td>59.52%</td><td>61.61%</td><td>60.37%</td><td>60.81%</td></tr>
+<tr><td>Gabor - KNN</td><td>74.60%</td><td>74.63%</td><td>75.34%</td><td>74.88%</td></tr>
+<tr><td>Gabor - SVM</td><td>76.19%</td><td>76.87%</td><td>76.83%</td><td>76.84%</td></tr>
+<tr><td>Gabor - ANN</td><td>76.19%</td><td>76.63%</td><td>76.91%</td><td>76.76%</td></tr>
+<tr><td>LBP - ANN</td><td>87.30%</td><td>87.85%</td><td>87.03%</td><td>87.30%</td></tr>
+<tr><td>LBP - SVM</td><td>85.71%</td><td>86.03%</td><td>85.23%</td><td>85.41%</td></tr>
+<tr><td>LBP - KNN</td><td>82.54%</td><td>82.39%</td><td>82.37%</td><td>82.22%</td></tr>
+<tr><td>ORB - ANN</td><td>72.22%</td><td>73.00%</td><td>72.45%</td><td>72.06%</td></tr>
+<tr><td>ORB - SVM</td><td>74.60%</td><td>74.97%</td><td>73.92%</td><td>73.81%</td></tr>
+<tr><td>ORB - KNN</td><td>69.05%</td><td>68.74%</td><td>68.39%</td><td>68.00%</td></tr>
+<tr><td>CNN (RGB) - Without Dropout</td><td>59.52%</td><td>61.39%</td><td>61.87%</td><td>58.29%</td></tr>
+<tr><td>CNN (RGB) - With Dropout</td><td>65.87%</td><td>68.53%</td><td>67.96%</td><td>66.99%</td></tr>
+<tr><td>CNN (Grayscale) - Without Dropout</td><td>61.11%</td><td>63.94%</td><td>62.34%</td><td>59.62%</td></tr>
+<tr><td>CNN (Grayscale) - With Dropout</td><td>76.19%</td><td>76.05%</td><td>75.96%</td><td>75.92%</td></tr>
+</tbody>
+</table>
+</div>
+<h4 class="results-subtitle">Damage Severity</h4>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Model</th>
+<th>Accuracy</th>
+<th>Precision</th>
+<th>Recall</th>
+<th>F1-score</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>HOG - KNN</td><td>50.26%</td><td>72.67%</td><td>50.26%</td><td>52.79%</td></tr>
+<tr><td>HOG - SVM</td><td>71.53%</td><td>62.79%</td><td>71.53%</td><td>66.87%</td></tr>
+<tr><td>HOG - ANN</td><td>68.54%</td><td>63.12%</td><td>68.54%</td><td>63.66%</td></tr>
+<tr><td>SIFT - KNN</td><td>60.81%</td><td>65.61%</td><td>60.81%</td><td>62.74%</td></tr>
+<tr><td>SIFT - SVM</td><td>69.60%</td><td>70.20%</td><td>69.60%</td><td>69.86%</td></tr>
+<tr><td>SIFT - ANN</td><td>68.72%</td><td>68.50%</td><td>68.72%</td><td>68.10%</td></tr>
+<tr><td>Custom CNN - Without Dropout</td><td>80.49%</td><td>78.36%</td><td>80.49%</td><td>79.12%</td></tr>
+<tr><td>Custom CNN - With Dropout</td><td>80.67%</td><td>78.04%</td><td>80.67%</td><td>78.94%</td></tr>
+</tbody>
+</table>
+</div>
+<details class="detail-block">
+<summary>5-Fold Cross-Validation Results</summary>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Model</th>
+<th>Accuracy</th>
+<th>Precision</th>
+<th>Recall</th>
+<th>F1-score</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>MobileNetV2</td><td>87.17 ± 1.50%</td><td>87.26 ± 1.47%</td><td>87.17 ± 1.50%</td><td>87.16 ± 1.50%</td></tr>
+<tr><td>EfficientNetB0</td><td>85.22 ± 2.84%</td><td>85.45 ± 2.78%</td><td>85.26 ± 2.83%</td><td>85.31 ± 2.81%</td></tr>
+<tr><td>ResNet50</td><td>86.19 ± 2.13%</td><td>86.91 ± 2.14%</td><td>86.16 ± 2.20%</td><td>86.43 ± 2.19%</td></tr>
+</tbody>
+</table>
+</div>
+</details>
+</article>
+<!-- DETECTION -->
+<article class="result-panel">
+<div class="result-panel-heading">
+<h3>Object Detection</h3>
+</div>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Model</th>
+<th>mAP@0.5</th>
+<th>mAP@0.5:0.95</th>
+<th>Precision</th>
+<th>Recall</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>YOLOv8n</td><td>44.20%</td><td>19.61%</td><td>46.01%</td><td>47.83%</td></tr>
+<tr><td>RetinaNet</td><td>32.54%</td><td>13.04%</td><td>65.03%</td><td>19.06%</td></tr>
+<tr><td>SSD300</td><td>32.73%</td><td>13.00%</td><td>75.34%</td><td>11.27%</td></tr>
+</tbody>
+</table>
+</div>
+</article>
+<!-- SEGMENTATION -->
+<article class="result-panel">
+<div class="result-panel-heading">
+<h3>Image Segmentation</h3>
+</div>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Model</th>
+<th>IoU / mIoU</th>
+<th>Dice</th>
+<th>Pixel Accuracy</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>FCN-ResNet50</td><td>61.43% (mIoU)</td><td>72.21%</td><td>97.44%</td></tr>
+<tr><td>U-Net ResNet34</td><td>56.70% (IoU)</td><td>72.37%</td><td>97.51%</td></tr>
+<tr><td>MobileNetV2 U-Net</td><td>40.15% (IoU)</td><td>57.29%</td><td>99.08%</td></tr>
+</tbody>
+</table>
+</div>
+</article>
+<!-- FUSION -->
+<article class="result-panel">
+<div class="result-panel-heading">
+<h3>Fusion Comparison</h3>
+</div>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Model</th>
+<th>Accuracy</th>
+<th>Precision</th>
+<th>Recall</th>
+<th>F1-score</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>MobileNetV2 Baseline</td><td>88.10%</td><td>88.81%</td><td>87.89%</td><td>88.26%</td></tr>
+<tr><td>Feature Fusion</td><td>88.10%</td><td>88.59%</td><td>87.81%</td><td>88.11%</td></tr>
+<tr class="best-row"><td>Model Fusion</td><td>89.68%</td><td>90.10%</td><td>89.54%</td><td>89.78%</td></tr>
+</tbody>
+</table>
+</div>
+<details class="detail-block">
+<summary>Feature Fusion — 5-Fold Results</summary>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Mean</th>
+<th>Standard Deviation</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Accuracy</td><td>83.63%</td><td>2.58%</td></tr>
+<tr><td>Precision</td><td>84.14%</td><td>3.00%</td></tr>
+<tr><td>Recall</td><td>83.73%</td><td>2.29%</td></tr>
+<tr><td>F1-score</td><td>83.86%</td><td>2.58%</td></tr>
+</tbody>
+</table>
+</div>
+</details>
+</article>
+</section>
+<!-- Limitations -->
+<section class="content-section" id="limitations">
+<div class="section-heading">
+<span class="section-kicker">05 / CONSIDERATIONS</span>
+<h2>Limitations</h2>
+</div>
+<div class="limitations-card">
+<ul>
+<li>Thin cracks, low contrast, small objects, and changing lighting can affect detection.</li>
+<li>Detection models may miss damaged areas or draw inaccurate bounding boxes.</li>
+<li>Segmentation masks may leave out parts of cracks or damaged areas.</li>
+<li>Results depend on the datasets, annotations, image quality, and evaluation settings.</li>
+</ul>
+</div>
+</section>
+<!-- Disclaimer -->
+<section class="disclaimer-card" id="disclaimer">
+<div aria-hidden="true" class="disclaimer-mark">i</div>
+<div>
+<span class="section-kicker">IMPORTANT NOTICE</span>
+<h2>Educational Use Only</h2>
+<p>
+                    MIRSAD is an academic project for education and demonstration.
+Its predictions do not replace professional road inspections,
+engineering assessments, or official road-safety decisions.
+                </p>
+</div>
+</section>
+</main>
+<!-- Shared MIRSAD footer -->
+<footer class="mirsad-unified-footer">
+<div class="mirsad-footer-brand">MIRSAD</div>
+<div class="mirsad-footer-university">
+        King Abdulaziz University · Artificial Intelligence II
+    </div>
+</footer>
+</body>
+</html>

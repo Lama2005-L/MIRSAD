@@ -1,0 +1,55 @@
+{
+    "damage_type": [
+        "Joud ResNet50 Transfer Learning",
+        "Joud ResNet50 Fine-Tuning",
+        "Joud ResNet50 Improved",
+        "Hoda EfficientNet Transfer Learning",
+        "Hoda EfficientNet Fine-Tuning",
+        "Hoda EfficientNet Improved",
+        "Hoda EfficientNet Final",
+        "Lama MobileNetV2 Transfer Learning",
+        "Lama MobileNetV2 Fine-Tuning",
+        "Lama MobileNetV2 Improved",
+        "Lama MobileNetV2 Final",
+        "Joud CNN without Dropout",
+        "Joud CNN with Dropout",
+        "Joud HOG KNN",
+        "Joud HOG SVM",
+        "Joud HOG ANN",
+        "Joud Gabor KNN",
+        "Joud Gabor SVM",
+        "Joud Gabor ANN",
+        "Hoda CNN without Dropout",
+        "Hoda CNN with Dropout",
+        "Hoda LBP KNN",
+        "Hoda LBP SVM",
+        "Hoda LBP ANN",
+        "Hoda ORB KNN",
+        "Hoda ORB SVM",
+        "Hoda ORB ANN"
+    ],
+    "damage_severity": [
+        "Lama CNN without Dropout",
+        "Lama CNN with Dropout",
+        "Lama HOG KNN",
+        "Lama HOG SVM",
+        "Lama HOG ANN",
+        "Lama SIFT KNN",
+        "Lama SIFT SVM",
+        "Lama SIFT ANN"
+    ],
+    "detection": [
+        "YOLOv8n",
+        "RetinaNet",
+        "SSD300"
+    ],
+    "segmentation": [
+        "MobileNetV2 U-Net",
+        "FCN-ResNet50",
+        "U-Net ResNet34"
+    ],
+    "fusion": [
+        "Feature Fusion",
+        "Model Fusion"
+    ]
+}

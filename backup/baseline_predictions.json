@@ -1,0 +1,31 @@
+{
+    "image": "/content/drive/MyDrive/Road Damage - Team Workspace/images.jpeg",
+    "selected_models": [
+        "Lama MobileNetV2 Improved",
+        "Lama HOG SVM",
+        "Lama CNN with Dropout"
+    ],
+    "damage_type": {
+        "Lama MobileNetV2 Improved": {
+            "label": "Pothole",
+            "confidence": 0.999528169631958
+        }
+    },
+    "damage_severity": {
+        "Lama HOG SVM": {
+            "label": "Minor_Damage",
+            "confidence": 0.4778466063489766
+        },
+        "Lama CNN with Dropout": {
+            "label": "Major_Damage",
+            "confidence": 0.5479550361633301
+        }
+    },
+    "timings_ms": {
+        "Lama MobileNetV2 Improved": 345.2,
+        "Lama HOG SVM": 5998.31,
+        "Lama CNN with Dropout": 1551.03
+    },
+    "analysis_ms": 9054.02,
+    "errors": {}
+}

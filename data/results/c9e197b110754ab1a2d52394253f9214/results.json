@@ -1,0 +1,172 @@
+{
+    "result_id": "c9e197b110754ab1a2d52394253f9214",
+    "selected_models": [
+        "Joud ResNet50 Fine-Tuning",
+        "Joud HOG SVM",
+        "Hoda ORB SVM",
+        "Lama SIFT KNN",
+        "RetinaNet",
+        "MobileNetV2 U-Net",
+        "Feature Fusion",
+        "Model Fusion"
+    ],
+    "successful_models": 8,
+    "predictions": {
+        "damage_type": {
+            "Joud ResNet50 Fine-Tuning": {
+                "label": "Pothole",
+                "confidence": 0.9996967315673828
+            },
+            "Joud HOG SVM": {
+                "label": "Pothole",
+                "confidence": 0.8847870494517242
+            },
+            "Hoda ORB SVM": {
+                "label": "Pothole",
+                "confidence": 0.6588545216992491
+            }
+        },
+        "damage_severity": {
+            "Lama SIFT KNN": {
+                "label": "Major_Damage",
+                "confidence": 0.8888888888888888
+            }
+        },
+        "fusion": {
+            "Feature Fusion": {
+                "label": "Pothole",
+                "confidence": 0.9185232351986375
+            },
+            "Model Fusion": {
+                "label": "Pothole",
+                "confidence": 0.8996376991271973,
+                "probabilities": {
+                    "Crack": 0.0069703757762908936,
+                    "Pothole": 0.8996376991271973,
+                    "Surface Erosion": 0.09339195489883423
+                },
+                "inference_ms": 5242.345175000082
+            }
+        }
+    },
+    "detection": {
+        "RetinaNet": [
+            {
+                "label": "Crack",
+                "confidence": 0.456025093793869,
+                "box": [
+                    129.8520965576172,
+                    22.61662483215332,
+                    207.8352508544922,
+                    47.38311767578125
+                ]
+            },
+            {
+                "label": "Crack",
+                "confidence": 0.34206366539001465,
+                "box": [
+                    23.261369705200195,
+                    88.5735855102539,
+                    237.26649475097656,
+                    176.8564453125
+                ]
+            },
+            {
+                "label": "Manhole",
+                "confidence": 0.3313792943954468,
+                "box": [
+                    86.27207946777344,
+                    100.4595718383789,
+                    237.93824768066406,
+                    164.25001525878906
+                ]
+            },
+            {
+                "label": "Pothole",
+                "confidence": 0.3046366274356842,
+                "box": [
+                    23.261369705200195,
+                    88.5735855102539,
+                    237.26649475097656,
+                    176.8564453125
+                ]
+            },
+            {
+                "label": "Pothole",
+                "confidence": 0.29127755761146545,
+                "box": [
+                    129.8520965576172,
+                    22.61662483215332,
+                    207.8352508544922,
+                    47.38311767578125
+                ]
+            },
+            {
+                "label": "Pothole",
+                "confidence": 0.2647656202316284,
+                "box": [
+                    130.81582641601562,
+                    27.643983840942383,
+                    160.10769653320312,
+                    41.63671112060547
+                ]
+            },
+            {
+                "label": "Crack",
+                "confidence": 0.2642991840839386,
+                "box": [
+                    130.81582641601562,
+                    27.643983840942383,
+                    160.10769653320312,
+                    41.63671112060547
+                ]
+            },
+            {
+                "label": "Pothole",
+                "confidence": 0.258760005235672,
+                "box": [
+                    89.09122467041016,
+                    101.1627426147461,
+                    236.63784790039062,
+                    162.48683166503906
+                ]
+            }
+        ]
+    },
+    "segmentation": {
+        "MobileNetV2 U-Net": {
+            "damage_percentage": 0.4171267329162066,
+            "mask_url": "/api/results/c9e197b110754ab1a2d52394253f9214/images/mask_0.png"
+        }
+    },
+    "panels": [
+        {
+            "title": "Original",
+            "filename": "panel_0.png",
+            "url": "/api/results/c9e197b110754ab1a2d52394253f9214/images/panel_0.png"
+        },
+        {
+            "title": "RetinaNet · 8 boxes",
+            "filename": "panel_1.png",
+            "url": "/api/results/c9e197b110754ab1a2d52394253f9214/images/panel_1.png"
+        },
+        {
+            "title": "MobileNetV2 U-Net · 0.42% damage",
+            "filename": "panel_2.png",
+            "url": "/api/results/c9e197b110754ab1a2d52394253f9214/images/panel_2.png"
+        }
+    ],
+    "timings_ms": {
+        "Joud ResNet50 Fine-Tuning": 236.19,
+        "Joud HOG SVM": 38.63,
+        "Hoda ORB SVM": 12.29,
+        "Lama SIFT KNN": 126.18,
+        "RetinaNet": 1871.13,
+        "MobileNetV2 U-Net": 180.4,
+        "Feature Fusion": 267.44,
+        "Model Fusion": 5242.42
+    },
+    "analysis_ms": 13774.52,
+    "cache_reused": true,
+    "errors": {}
+}

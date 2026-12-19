@@ -1,0 +1,32 @@
+{
+    "result_id": "98c1202687e54118bbe829aa92be200f",
+    "selected_models": [
+        "Lama MobileNetV2 Improved"
+    ],
+    "successful_models": 1,
+    "predictions": {
+        "damage_type": {
+            "Lama MobileNetV2 Improved": {
+                "label": "Pothole",
+                "confidence": 0.999880313873291
+            }
+        },
+        "damage_severity": {},
+        "fusion": {}
+    },
+    "detection": {},
+    "segmentation": {},
+    "panels": [
+        {
+            "title": "Original",
+            "filename": "panel_0.png",
+            "url": "/api/results/98c1202687e54118bbe829aa92be200f/images/panel_0.png"
+        }
+    ],
+    "timings_ms": {
+        "Lama MobileNetV2 Improved": 153.99
+    },
+    "analysis_ms": 909.51,
+    "cache_reused": true,
+    "errors": {}
+}

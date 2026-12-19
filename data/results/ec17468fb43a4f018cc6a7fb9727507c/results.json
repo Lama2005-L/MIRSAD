@@ -1,0 +1,38 @@
+{
+    "result_id": "ec17468fb43a4f018cc6a7fb9727507c",
+    "selected_models": [
+        "Lama MobileNetV2 Transfer Learning",
+        "Hoda EfficientNet Transfer Learning"
+    ],
+    "successful_models": 2,
+    "predictions": {
+        "damage_type": {
+            "Lama MobileNetV2 Transfer Learning": {
+                "label": "Pothole",
+                "confidence": 0.9994833469390869
+            },
+            "Hoda EfficientNet Transfer Learning": {
+                "label": "Pothole",
+                "confidence": 0.970984160900116
+            }
+        },
+        "damage_severity": {},
+        "fusion": {}
+    },
+    "detection": {},
+    "segmentation": {},
+    "panels": [
+        {
+            "title": "Original",
+            "filename": "panel_0.png",
+            "url": "/api/results/ec17468fb43a4f018cc6a7fb9727507c/images/panel_0.png"
+        }
+    ],
+    "timings_ms": {
+        "Lama MobileNetV2 Transfer Learning": 165.52,
+        "Hoda EfficientNet Transfer Learning": 425.26
+    },
+    "analysis_ms": 2146.86,
+    "cache_reused": true,
+    "errors": {}
+}

@@ -1,0 +1,37 @@
+{
+    "result_id": "8fc60d2cc53c4638a4c6bd8a4e02b8e1",
+    "selected_models": [
+        "FCN-ResNet50"
+    ],
+    "successful_models": 1,
+    "predictions": {
+        "damage_type": {},
+        "damage_severity": {},
+        "fusion": {}
+    },
+    "detection": {},
+    "segmentation": {
+        "FCN-ResNet50": {
+            "damage_percentage": 9.47613789719053,
+            "mask_url": "/api/results/8fc60d2cc53c4638a4c6bd8a4e02b8e1/images/mask_0.png"
+        }
+    },
+    "panels": [
+        {
+            "title": "Original",
+            "filename": "panel_0.png",
+            "url": "/api/results/8fc60d2cc53c4638a4c6bd8a4e02b8e1/images/panel_0.png"
+        },
+        {
+            "title": "FCN-ResNet50 · 9.48% damage",
+            "filename": "panel_1.png",
+            "url": "/api/results/8fc60d2cc53c4638a4c6bd8a4e02b8e1/images/panel_1.png"
+        }
+    ],
+    "timings_ms": {
+        "FCN-ResNet50": 1255.08
+    },
+    "analysis_ms": 2137.39,
+    "cache_reused": true,
+    "errors": {}
+}

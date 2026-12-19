@@ -1,0 +1,72 @@
+{
+    "result_id": "ee95dff2759d4a3d90cf291c4155ea08",
+    "selected_models": [
+        "Lama MobileNetV2 Final",
+        "YOLOv8n"
+    ],
+    "successful_models": 2,
+    "predictions": {
+        "damage_type": {
+            "Lama MobileNetV2 Final": {
+                "label": "Pothole",
+                "confidence": 0.8659812808036804
+            }
+        },
+        "damage_severity": {},
+        "fusion": {}
+    },
+    "detection": {
+        "YOLOv8n": [
+            {
+                "label": "pothole",
+                "confidence": 0.376137375831604,
+                "box": [
+                    211.28848266601562,
+                    573.9880981445312,
+                    355.44622802734375,
+                    640.0651245117188
+                ]
+            },
+            {
+                "label": "crack",
+                "confidence": 0.34869951009750366,
+                "box": [
+                    46.951168060302734,
+                    370.4070739746094,
+                    927.1845703125,
+                    767.1705932617188
+                ]
+            },
+            {
+                "label": "pothole",
+                "confidence": 0.2918396592140198,
+                "box": [
+                    142.45986938476562,
+                    459.63055419921875,
+                    305.5533752441406,
+                    538.906005859375
+                ]
+            }
+        ]
+    },
+    "segmentation": {},
+    "panels": [
+        {
+            "title": "Original",
+            "filename": "panel_0.png",
+            "url": "/api/results/ee95dff2759d4a3d90cf291c4155ea08/images/panel_0.png"
+        },
+        {
+            "title": "YOLOv8n · 3 boxes",
+            "filename": "panel_1.png",
+            "url": "/api/results/ee95dff2759d4a3d90cf291c4155ea08/images/panel_1.png"
+        }
+    ],
+    "timings_ms": {
+        "Lama MobileNetV2 Final": 353.14,
+        "YOLOv8n": 171.79
+    },
+    "analysis_ms": 2442.02,
+    "cache_reused": true,
+    "errors": {}
+}

@@ -1,0 +1,518 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* =========================
+   MIRSAD Design System
+   ========================= */
+
+:root {
+    --primary: #172733;
+    --secondary: #34485A;
+    --accent: #B94436;
+    --background: #F4F5F7;
+    --white: #FFFFFF;
+    --text: #172733;
+    --muted: #687783;
+    --border: #DDE2E7;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    direction: ltr;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+/* =========================
+   Navigation Bar
+   ========================= */
+
+.navbar {
+    height: 84px;
+    width: 100%;
+    background: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 7%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid var(--border);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand img {
+    width: 43px;
+    height: 43px;
+}
+
+.brand span {
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    color: var(--primary);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 38px;
+}
+
+.nav-links a {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--secondary);
+    position: relative;
+    padding: 12px 0;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--accent);
+}
+
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    bottom: 3px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--accent);
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+    width: 100%;
+}
+
+/* =========================
+   Cinematic Hero
+   ========================= */
+
+.hero {
+    position: relative;
+    width: 100%;
+    height: calc(100vh - 84px);
+    height: calc(100svh - 84px);
+    min-height: 560px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    border-bottom: 4px solid var(--accent);
+    background: var(--primary);
+}
+
+.hero-slides {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+}
+
+.hero-slide {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 0;
+    transform: scale(1);
+    transition:
+        opacity 1.5s ease-in-out,
+        transform 8s ease-out;
+}
+
+.hero-slide.active {
+    opacity: 1;
+    transform: scale(1.06);
+}
+
+/* Dark overlay for readable text */
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(10, 20, 29, 0.85) 0%,
+        rgba(10, 20, 29, 0.58) 40%,
+        rgba(10, 20, 29, 0.18) 75%,
+        rgba(10, 20, 29, 0.10) 100%
+    );
+    z-index: 1;
+}
+
+/* =========================
+   Hero Content
+   ========================= */
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 1000px;
+    padding: 50px 10% 90px;
+    color: var(--white);
+    animation: contentReveal 1.2s ease-out;
+}
+
+.hero-eyebrow {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    color: #D6E3EB;
+    margin-bottom: 28px;
+    padding-left: 15px;
+    border-left: 3px solid var(--accent);
+}
+
+.hero-content h1 {
+    font-size: clamp(42px, 5.5vw, 80px);
+    font-weight: 700;
+    line-height: 1.12;
+    letter-spacing: -2.5px;
+    margin-bottom: 25px;
+}
+
+.hero-content p {
+    max-width: 510px;
+    font-size: 17px;
+    line-height: 1.9;
+    font-weight: 400;
+    color: #E0E7ED;
+    margin-bottom: 38px;
+}
+
+.hero-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    color: var(--white);
+    border: 1px solid rgba(255,255,255,0.75);
+    background: rgba(255,255,255,0.06);
+    backdrop-filter: blur(8px);
+    padding: 17px 28px;
+    border-radius: 3px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.35s ease;
+}
+
+.hero-button:hover {
+    background: var(--white);
+    color: var(--primary);
+    transform: translateY(-3px);
+}
+
+.hero-button span {
+    font-size: 20px;
+}
+
+/* =========================
+   Slideshow Controls
+   ========================= */
+
+.slider-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 5;
+    width: 42px;
+    height: 42px;
+    border: 1px solid rgba(255,255,255,0.35);
+    border-radius: 50%;
+    background: rgba(10,20,29,0.20);
+    color: var(--white);
+    font-size: 15px;
+    backdrop-filter: blur(5px);
+    transition: background 0.3s ease;
+}
+
+.slider-arrow:hover {
+    background: rgba(255,255,255,0.30);
+}
+
+.slider-arrow.prev {
+    left: 25px;
+}
+
+.slider-arrow.next {
+    right: 25px;
+}
+
+.slider-dots {
+    position: absolute;
+    bottom: 35px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    z-index: 5;
+}
+
+.dot {
+    width: 9px;
+    height: 9px;
+    border: 1px solid rgba(255,255,255,0.7);
+    border-radius: 20px;
+    background: rgba(255,255,255,0.25);
+    transition: all 0.4s ease;
+}
+
+.dot.active {
+    width: 30px;
+    background: var(--white);
+}
+
+.slider-pause {
+    position: absolute;
+    bottom: 25px;
+    right: 35px;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 1px solid rgba(255,255,255,0.4);
+    background: rgba(10,20,29,0.25);
+    color: var(--white);
+    font-size: 12px;
+    z-index: 5;
+}
+
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 5px;
+}
+
+/* =========================
+   Animations
+   ========================= */
+
+@keyframes contentReveal {
+    from {
+        opacity: 0;
+        transform: translateY(22px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================
+   Responsive Design
+   ========================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        height: 72px;
+        padding: 0 4%;
+    }
+
+    .brand img {
+        width: 32px;
+        height: 32px;
+    }
+
+    .brand span {
+        font-size: 19px;
+        letter-spacing: 2px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero {
+        height: calc(100svh - 72px);
+        min-height: 520px;
+    }
+
+    .hero-content {
+        padding: 40px 9% 90px;
+    }
+
+    .hero-content h1 {
+        font-size: 44px;
+        letter-spacing: -1.5px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
+    .hero-eyebrow {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .slider-arrow {
+        width: 30px;
+        height: 30px;
+        font-size: 12px;
+    }
+
+    .slider-arrow.prev {
+        left: 7px;
+    }
+
+    .slider-arrow.next {
+        right: 7px;
+    }
+
+    .slider-pause {
+        right: 15px;
+    }
+}
+
+@media (max-width: 420px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+        height: 105px;
+        padding: 10px;
+        gap: 3px;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: center;
+        gap: 25px;
+    }
+
+    .hero {
+        height: calc(100svh - 105px);
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+
+    .hero-slide.active {
+        transform: none;
+    }
+}
+
+/* =========================
+   Home Page Refinements
+   ========================= */
+
+/* Smaller and more elegant heading */
+
+.hero-content h1 {
+    font-size: clamp(36px, 4.5vw, 64px);
+    line-height: 1.15;
+    letter-spacing: -1.8px;
+}
+
+/* Lighter overlay for clearer road images */
+
+.hero-overlay {
+    background: linear-gradient(
+        90deg,
+        rgba(10, 20, 29, 0.72) 0%,
+        rgba(10, 20, 29, 0.42) 40%,
+        rgba(10, 20, 29, 0.08) 75%,
+        rgba(10, 20, 29, 0.02) 100%
+    );
+}
+
+/* Improve text readability */
+
+.hero-content h1,
+.hero-content p {
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+}
+
+/* Move navigation arrows away from edges */
+
+.slider-arrow.prev {
+    left: 40px;
+}
+
+.slider-arrow.next {
+    right: 40px;
+}
+
+/* Keep pause button inside the screen */
+
+.slider-pause {
+    right: 40px;
+}
+
+/* Responsive adjustments */
+
+@media (max-width: 768px) {
+
+    .hero-content h1 {
+        font-size: 38px;
+        letter-spacing: -1px;
+    }
+
+    .slider-arrow.prev {
+        left: 12px;
+    }
+
+    .slider-arrow.next {
+        right: 12px;
+    }
+
+    .slider-pause {
+        right: 18px;
+    }
+}
+
+@media (max-width: 420px) {
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+}

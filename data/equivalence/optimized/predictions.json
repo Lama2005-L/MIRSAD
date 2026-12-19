@@ -1,0 +1,446 @@
+{
+    "results": {
+        "Joud ResNet50 Transfer Learning": {
+            "task": "damage_type",
+            "prediction": {
+                "label": "Pothole",
+                "confidence": 0.9753516912460327
+            }
+        },
+        "Joud ResNet50 Fine-Tuning": {
+            "task": "damage_type",
+            "prediction": {
+                "label": "Pothole",
+                "confidence": 0.9996967315673828
+            }
+        },
+        "Joud ResNet50 Improved": {
+            "task": "damage_type",
+            "prediction": {
+                "label": "Pothole",
+                "confidence": 0.9976087808609009
+            }
+        },
+        "Hoda EfficientNet Transfer Learning": {
+            "task": "damage_type",
+            "prediction": {
+                "label": "Pothole",
+                "confidence": 0.9477733373641968
+            }
+        },
+        "Hoda EfficientNet Fine-Tuning": {
+            "task": "damage_type",
+            "prediction": {
+                "label": "Pothole",
+                "confidence": 0.9562599658966064
+            }
+        },
+        "Hoda EfficientNet Improved": {
+            "task": "damage_type",
+            "prediction": {
+                "label": "Pothole",
+                "confidence": 0.9076159000396729
+            }
+        },
+        "Hoda EfficientNet Final": {
+            "task": "damage_type",
+            "prediction": {
+                "label": "Pothole",
+                "confidence": 0.9151928424835205
+            }
+        },
+        "Lama MobileNetV2 Transfer Learning": {
+            "task": "damage_type",
+            "prediction": {
+                "label": "Pothole",
+                "confidence": 0.9986485838890076
+            }
+        },
+        "Lama MobileNetV2 Fine-Tuning": {
+            "task": "damage_type",
+            "prediction": {
+                "label": "Pothole",
+                "confidence": 0.9988504648208618
+            }
+        },
+        "Lama MobileNetV2 Improved": {
+            "task": "damage_type",
+            "prediction": {
+                "label": "Pothole",
+                "confidence": 0.999528169631958
+            }
+        },
+        "Lama MobileNetV2 Final": {
+            "task": "damage_type",
+            "prediction": {
+                "label": "Pothole",
+                "confidence": 0.9988142251968384
+            }
+        },
+        "Joud CNN without Dropout": {
+            "task": "damage_type",
+            "prediction": {
+                "label": "Pothole",
+                "confidence": 1.0
+            }
+        },
+        "Joud CNN with Dropout": {
+            "task": "damage_type",
+            "prediction": {
+                "label": "Pothole",
+                "confidence": 0.999976396560669
+            }
+        },
+        "Joud HOG KNN": {
+            "task": "damage_type",
+            "prediction": {
+                "label": "Crack",
+                "confidence": 0.6
+            }
+        },
+        "Joud HOG SVM": {
+            "task": "damage_type",
+            "prediction": {
+                "label": "Pothole",
+                "confidence": 0.8847870494517242
+            }
+        },
+        "Joud HOG ANN": {
+            "task": "damage_type",
+            "prediction": {
+                "label": "Crack",
+                "confidence": 0.8189724087715149
+            }
+        },
+        "Joud Gabor KNN": {
+            "task": "damage_type",
+            "prediction": {
+                "label": "Pothole",
+                "confidence": 1.0
+            }
+        },
+        "Joud Gabor SVM": {
+            "task": "damage_type",
+            "prediction": {
+                "label": "Pothole",
+                "confidence": 0.9429588043877417
+            }
+        },
+        "Joud Gabor ANN": {
+            "task": "damage_type",
+            "prediction": {
+                "label": "Pothole",
+                "confidence": 0.9334004521369934
+            }
+        },
+        "Hoda CNN without Dropout": {
+            "task": "damage_type",
+            "prediction": {
+                "label": "Pothole",
+                "confidence": 0.9999997615814209
+            }
+        },
+        "Hoda CNN with Dropout": {
+            "task": "damage_type",
+            "prediction": {
+                "label": "Pothole",
+                "confidence": 0.9270668625831604
+            }
+        },
+        "Hoda LBP KNN": {
+            "task": "damage_type",
+            "prediction": {
+                "label": "Surface Erosion",
+                "confidence": 0.7292386047947098
+            }
+        },
+        "Hoda LBP SVM": {
+            "task": "damage_type",
+            "prediction": {
+                "label": "Surface Erosion",
+                "confidence": 0.7851620077672324
+            }
+        },
+        "Hoda LBP ANN": {
+            "task": "damage_type",
+            "prediction": {
+                "label": "Surface Erosion",
+                "confidence": 0.8711729845552653
+            }
+        },
+        "Hoda ORB KNN": {
+            "task": "damage_type",
+            "prediction": {
+                "label": "Pothole",
+                "confidence": 0.6746488414136304
+            }
+        },
+        "Hoda ORB SVM": {
+            "task": "damage_type",
+            "prediction": {
+                "label": "Pothole",
+                "confidence": 0.6588545216992491
+            }
+        },
+        "Hoda ORB ANN": {
+            "task": "damage_type",
+            "prediction": {
+                "label": "Pothole",
+                "confidence": 0.9915265757056009
+            }
+        },
+        "Lama CNN without Dropout": {
+            "task": "damage_severity",
+            "prediction": {
+                "label": "Minor_Damage",
+                "confidence": 0.8982272148132324
+            }
+        },
+        "Lama CNN with Dropout": {
+            "task": "damage_severity",
+            "prediction": {
+                "label": "Major_Damage",
+                "confidence": 0.5479550957679749
+            }
+        },
+        "Lama HOG KNN": {
+            "task": "damage_severity",
+            "prediction": {
+                "label": "Minor_Damage",
+                "confidence": 0.5454545454545454
+            }
+        },
+        "Lama HOG SVM": {
+            "task": "damage_severity",
+            "prediction": {
+                "label": "Minor_Damage",
+                "confidence": 0.4778466063489766
+            }
+        },
+        "Lama HOG ANN": {
+            "task": "damage_severity",
+            "prediction": {
+                "label": "Major_Damage",
+                "confidence": 1.0
+            }
+        },
+        "Lama SIFT KNN": {
+            "task": "damage_severity",
+            "prediction": {
+                "label": "Major_Damage",
+                "confidence": 0.8888888888888888
+            }
+        },
+        "Lama SIFT SVM": {
+            "task": "damage_severity",
+            "prediction": {
+                "label": "Major_Damage",
+                "confidence": 0.748004648849718
+            }
+        },
+        "Lama SIFT ANN": {
+            "task": "damage_severity",
+            "prediction": {
+                "label": "Major_Damage",
+                "confidence": 0.9947158694267273
+            }
+        },
+        "YOLOv8n": {
+            "task": "detection",
+            "prediction": [
+                {
+                    "box": [
+                        130.21055603027344,
+                        25.936660766601562,
+                        187.3370819091797,
+                        44.69820022583008
+                    ],
+                    "label": "pothole",
+                    "confidence": 0.38954201340675354
+                },
+                {
+                    "box": [
+                        125.8427505493164,
+                        22.535005569458008,
+                        206.36087036132812,
+                        49.166343688964844
+                    ],
+                    "label": "pothole",
+                    "confidence": 0.3620440363883972
+                },
+                {
+                    "box": [
+                        0.0,
+                        82.95169830322266,
+                        248.86436462402344,
+                        247.0
+                    ],
+                    "label": "crack",
+                    "confidence": 0.25244638323783875
+                }
+            ]
+        },
+        "RetinaNet": {
+            "task": "detection",
+            "prediction": [
+                {
+                    "box": [
+                        129.8520965576172,
+                        22.61662483215332,
+                        207.8352508544922,
+                        47.38311767578125
+                    ],
+                    "label": "Crack",
+                    "confidence": 0.456025093793869
+                },
+                {
+                    "box": [
+                        23.261369705200195,
+                        88.5735855102539,
+                        237.26649475097656,
+                        176.8564453125
+                    ],
+                    "label": "Crack",
+                    "confidence": 0.34206366539001465
+                },
+                {
+                    "box": [
+                        86.27207946777344,
+                        100.4595718383789,
+                        237.93824768066406,
+                        164.25001525878906
+                    ],
+                    "label": "Manhole",
+                    "confidence": 0.3313792943954468
+                },
+                {
+                    "box": [
+                        23.261369705200195,
+                        88.5735855102539,
+                        237.26649475097656,
+                        176.8564453125
+                    ],
+                    "label": "Pothole",
+                    "confidence": 0.3046366274356842
+                },
+                {
+                    "box": [
+                        129.8520965576172,
+                        22.61662483215332,
+                        207.8352508544922,
+                        47.38311767578125
+                    ],
+                    "label": "Pothole",
+                    "confidence": 0.29127755761146545
+                },
+                {
+                    "box": [
+                        130.81582641601562,
+                        27.643983840942383,
+                        160.10769653320312,
+                        41.63671112060547
+                    ],
+                    "label": "Pothole",
+                    "confidence": 0.2647656202316284
+                },
+                {
+                    "box": [
+                        130.81582641601562,
+                        27.643983840942383,
+                        160.10769653320312,
+                        41.63671112060547
+                    ],
+                    "label": "Crack",
+                    "confidence": 0.2642991840839386
+                },
+                {
+                    "box": [
+                        89.09122467041016,
+                        101.1627426147461,
+                        236.63784790039062,
+                        162.48683166503906
+                    ],
+                    "label": "Pothole",
+                    "confidence": 0.258760005235672
+                }
+            ]
+        },
+        "SSD300": {
+            "task": "detection",
+            "prediction": [
+                {
+                    "label": "Crack",
+                    "confidence": 0.6301138401031494,
+                    "box": [
+                        17.10491180419922,
+                        102.3510971069336,
+                        244.03656005859375,
+                        234.1067657470703
+                    ]
+                },
+                {
+                    "label": "Crack",
+                    "confidence": 0.31945526599884033,
+                    "box": [
+                        64.07573699951172,
+                        98.50016784667969,
+                        259.1537780761719,
+                        181.35675048828125
+                    ]
+                },
+                {
+                    "label": "Crack",
+                    "confidence": 0.31106287240982056,
+                    "box": [
+                        128.615478515625,
+                        87.61319732666016,
+                        330.0,
+                        242.04034423828125
+                    ]
+                },
+                {
+                    "label": "Crack",
+                    "confidence": 0.2859675884246826,
+                    "box": [
+                        135.6420135498047,
+                        23.062313079833984,
+                        219.3689727783203,
+                        56.40235137939453
+                    ]
+                }
+            ]
+        },
+        "MobileNetV2 U-Net": {
+            "task": "segmentation",
+            "mask_file": "mask_39.npy"
+        },
+        "FCN-ResNet50": {
+            "task": "segmentation",
+            "mask_file": "mask_40.npy"
+        },
+        "U-Net ResNet34": {
+            "task": "segmentation",
+            "mask_file": "mask_41.npy"
+        },
+        "Feature Fusion": {
+            "task": "fusion",
+            "prediction": {
+                "label": "Pothole",
+                "confidence": 0.9185232212896123
+            }
+        },
+        "Model Fusion": {
+            "task": "fusion",
+            "prediction": {
+                "label": "Pothole",
+                "confidence": 0.8996376991271973,
+                "probabilities": {
+                    "Crack": 0.006970374379307032,
+                    "Pothole": 0.8996376991271973,
+                    "Surface Erosion": 0.09339194744825363
+                }
+            }
+        }
+    },
+    "errors": {}
+}

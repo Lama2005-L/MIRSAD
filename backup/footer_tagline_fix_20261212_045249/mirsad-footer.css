@@ -1,0 +1,38 @@
+
+.mirsad-unified-footer {
+    box-sizing: border-box;
+    width: 100%;
+    background: #172733;
+    color: white;
+    min-height: 76px;
+    padding: 22px 6%;
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    align-items: center;
+    font-family: Inter, Arial, sans-serif;
+}
+
+.mirsad-footer-brand {
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-align: left;
+}
+
+.mirsad-footer-university {
+    font-size: 11px;
+    color: #BCCAD5;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .mirsad-unified-footer {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+    .mirsad-footer-brand,
+    .mirsad-footer-university {
+        text-align: center;
+    }
+}

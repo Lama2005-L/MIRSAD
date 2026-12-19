@@ -1,0 +1,376 @@
+Starting MIRSAD Inspection Engine...
+=== MIRSAD Model Initialization ===
+Total models: 43
+[1/43] Joud ResNet50 Transfer Learning
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+W0000 00:00:1797034274.983550   36183 gpu_bfc_allocator.cc:47] Overriding orig_value setting because the TF_FORCE_GPU_ALLOW_GROWTH environment variable is set. Original config value was false.
+  Ready
+  Cached objects: 1
+  Available RAM: 9.0 GB
+[2/43] Joud ResNet50 Fine-Tuning
+  Ready
+  Cached objects: 2
+  Available RAM: 8.97 GB
+[3/43] Joud ResNet50 Improved
+  Ready
+  Cached objects: 3
+  Available RAM: 8.96 GB
+[4/43] Hoda EfficientNet Transfer Learning
+  Ready
+  Cached objects: 4
+  Available RAM: 8.95 GB
+[5/43] Hoda EfficientNet Fine-Tuning
+  Ready
+  Cached objects: 5
+  Available RAM: 8.94 GB
+[6/43] Hoda EfficientNet Improved
+  Ready
+  Cached objects: 6
+  Available RAM: 8.94 GB
+[7/43] Hoda EfficientNet Final
+  Ready
+  Cached objects: 7
+  Available RAM: 8.92 GB
+[8/43] Lama MobileNetV2 Transfer Learning
+  Ready
+  Cached objects: 8
+  Available RAM: 8.91 GB
+[9/43] Lama MobileNetV2 Fine-Tuning
+  Ready
+  Cached objects: 9
+  Available RAM: 8.9 GB
+[10/43] Lama MobileNetV2 Improved
+  Ready
+  Cached objects: 10
+  Available RAM: 8.88 GB
+[11/43] Lama MobileNetV2 Final
+  Ready
+  Cached objects: 11
+  Available RAM: 8.86 GB
+[12/43] Joud CNN without Dropout
+  Ready
+  Cached objects: 12
+  Available RAM: 8.8 GB
+[13/43] Joud CNN with Dropout
+  Ready
+  Cached objects: 13
+  Available RAM: 8.82 GB
+[14/43] Joud HOG KNN
+  Ready
+  Cached objects: 14
+  Available RAM: 8.7 GB
+[15/43] Joud HOG SVM
+  Ready
+  Cached objects: 15
+  Available RAM: 8.63 GB
+[16/43] Joud HOG ANN
+  Ready
+  Cached objects: 16
+  Available RAM: 8.68 GB
+[17/43] Joud Gabor KNN
+  Ready
+  Cached objects: 16
+  Available RAM: 8.71 GB
+[18/43] Joud Gabor SVM
+  Ready
+  Cached objects: 16
+  Available RAM: 8.71 GB
+[19/43] Joud Gabor ANN
+  Ready
+  Cached objects: 17
+  Available RAM: 8.7 GB
+[20/43] Hoda CNN without Dropout
+  Ready
+  Cached objects: 18
+  Available RAM: 8.68 GB
+[21/43] Hoda CNN with Dropout
+  Ready
+  Cached objects: 19
+  Available RAM: 8.67 GB
+[22/43] Hoda LBP KNN
+/usr/local/lib/python3.13/dist-packages/sklearn/base.py:380: InconsistentVersionWarning: Trying to unpickle estimator StandardScaler from version 1.9.1 when using version 1.6.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/base.py:380: InconsistentVersionWarning: Trying to unpickle estimator KNeighborsClassifier from version 1.9.1 when using version 1.6.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+  Ready
+  Cached objects: 21
+  Available RAM: 8.67 GB
+[23/43] Hoda LBP SVM
+/usr/local/lib/python3.13/dist-packages/sklearn/base.py:380: InconsistentVersionWarning: Trying to unpickle estimator SVC from version 1.9.1 when using version 1.6.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+  Ready
+  Cached objects: 22
+  Available RAM: 8.68 GB
+[24/43] Hoda LBP ANN
+/usr/local/lib/python3.13/dist-packages/sklearn/base.py:380: InconsistentVersionWarning: Trying to unpickle estimator LabelBinarizer from version 1.9.1 when using version 1.6.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/base.py:380: InconsistentVersionWarning: Trying to unpickle estimator MLPClassifier from version 1.9.1 when using version 1.6.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+  Ready
+  Cached objects: 23
+  Available RAM: 8.68 GB
+[25/43] Hoda ORB KNN
+/usr/local/lib/python3.13/dist-packages/sklearn/base.py:380: InconsistentVersionWarning: Trying to unpickle estimator StandardScaler from version 1.9.1 when using version 1.6.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/base.py:380: InconsistentVersionWarning: Trying to unpickle estimator KNeighborsClassifier from version 1.9.1 when using version 1.6.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+  Ready
+  Cached objects: 25
+  Available RAM: 8.6 GB
+[26/43] Hoda ORB SVM
+/usr/local/lib/python3.13/dist-packages/sklearn/base.py:380: InconsistentVersionWarning: Trying to unpickle estimator SVC from version 1.9.1 when using version 1.6.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+  Ready
+  Cached objects: 26
+  Available RAM: 8.61 GB
+[27/43] Hoda ORB ANN
+/usr/local/lib/python3.13/dist-packages/sklearn/base.py:380: InconsistentVersionWarning: Trying to unpickle estimator LabelBinarizer from version 1.9.1 when using version 1.6.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/base.py:380: InconsistentVersionWarning: Trying to unpickle estimator MLPClassifier from version 1.9.1 when using version 1.6.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+  Ready
+  Cached objects: 27
+  Available RAM: 8.61 GB
+[28/43] Lama CNN without Dropout
+  Ready
+  Cached objects: 28
+  Available RAM: 8.6 GB
+[29/43] Lama CNN with Dropout
+  Ready
+  Cached objects: 29
+  Available RAM: 8.62 GB
+[30/43] Lama HOG KNN
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  7.05it/s]100%|██████████| 1/1 [00:00<00:00,  7.02it/s]
+  Ready
+  Cached objects: 31
+  Available RAM: 7.47 GB
+[31/43] Lama HOG SVM
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  8.15it/s]100%|██████████| 1/1 [00:00<00:00,  8.12it/s]
+  Ready
+  Cached objects: 32
+  Available RAM: 6.35 GB
+[32/43] Lama HOG ANN
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00,  4.79it/s]100%|██████████| 1/1 [00:00<00:00,  4.78it/s]
+  Ready
+  Cached objects: 33
+  Available RAM: 6.3 GB
+[33/43] Lama SIFT KNN
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 24.30it/s]
+  Ready
+  Cached objects: 35
+  Available RAM: 6.3 GB
+[34/43] Lama SIFT SVM
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 26.98it/s]
+  Ready
+  Cached objects: 36
+  Available RAM: 6.31 GB
+[35/43] Lama SIFT ANN
+  0%|          | 0/1 [00:00<?, ?it/s]100%|██████████| 1/1 [00:00<00:00, 27.71it/s]
+  Ready
+  Cached objects: 37
+  Available RAM: 6.31 GB
+[36/43] YOLOv8n
+  Ready
+  Cached objects: 38
+  Available RAM: 6.0 GB
+[37/43] RetinaNet
+  Ready
+  Cached objects: 39
+  Available RAM: 5.77 GB
+[38/43] SSD300
+  Ready
+  Cached objects: 40
+  Available RAM: 5.56 GB
+[39/43] MobileNetV2 U-Net
+  Ready
+  Cached objects: 41
+  Available RAM: 5.38 GB
+[40/43] FCN-ResNet50
+  Ready
+  Cached objects: 42
+  Available RAM: 5.22 GB
+[41/43] U-Net ResNet34
+  Ready
+  Cached objects: 43
+  Available RAM: 5.11 GB
+[42/43] Feature Fusion
+  Ready
+  Cached objects: 45
+  Available RAM: 5.07 GB
+[43/43] Model Fusion
+  Ready
+  Cached objects: 60
+  Available RAM: 5.03 GB
+Initialized models: 43 / 43
+MIRSAD engine is ready.
+ * Serving Flask app 'app'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.28.0.12:5000
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [12/Dec/2026 00:13:35] "GET /api/status HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:13:35] "GET /results?id=ad8e7de2e8bf48719531f1afd73ee02c HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:13:35] "GET /static/css/results.css HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:13:35] "GET /static/js/results.js HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:13:35] "GET /api/results/ad8e7de2e8bf48719531f1afd73ee02c HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:14:03] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:14:03] "GET /static/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:14:03] "GET /static/js/slider.js HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:14:03] "GET /static/images/logo.svg HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:14:03] "GET /static/images/hero/hero_01.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:14:03] "GET /static/images/hero/hero_02.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:14:03] "GET /static/images/hero/hero_05.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:14:03] "GET /static/images/hero/hero_06.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:14:03] "GET /static/images/hero/hero_04.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:14:04] "GET /static/images/hero/hero_03.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:14:15] "GET /inspect HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:14:15] "GET /static/images/logo.svg HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:14:15] "GET /static/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:14:15] "GET /static/css/inspect.css HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:14:15] "GET /static/js/inspect.js HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:14:16] "GET /static/js/model_catalog.json HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:14:19] "GET /results HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:14:19] "GET /static/js/results.js HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:14:19] "GET /static/css/results.css HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:14:24] "GET /about HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:14:27] "GET /inspect HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:14:28] "GET /static/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:14:28] "GET /static/images/logo.svg HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:14:28] "GET /static/js/inspect.js HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:14:28] "GET /static/css/inspect.css HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:14:28] "GET /static/js/model_catalog.json HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:14:55] "POST /api/inspect HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:14:55] "GET /results?id=98c1202687e54118bbe829aa92be200f HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:14:56] "GET /static/js/results.js HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:14:56] "GET /static/css/results.css HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:14:56] "GET /api/results/98c1202687e54118bbe829aa92be200f HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:14:56] "GET /api/results/98c1202687e54118bbe829aa92be200f/images/panel_0.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:15:01] "GET /inspect HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:15:01] "GET /static/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:15:01] "GET /static/css/inspect.css HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:15:01] "GET /static/js/inspect.js HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:15:01] "GET /static/images/logo.svg HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:15:02] "GET /static/js/model_catalog.json HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:15:25] "POST /api/inspect HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:15:30] "GET /results?id=ec17468fb43a4f018cc6a7fb9727507c HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:15:30] "GET /static/css/results.css HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:15:30] "GET /static/js/results.js HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:15:30] "GET /api/results/ec17468fb43a4f018cc6a7fb9727507c HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:15:31] "GET /api/results/ec17468fb43a4f018cc6a7fb9727507c/images/panel_0.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:15:51] "GET /inspect HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:15:52] "GET /static/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:15:52] "GET /static/css/inspect.css HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:15:52] "GET /static/images/logo.svg HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:15:52] "GET /static/js/inspect.js HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:15:52] "GET /static/js/model_catalog.json HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:16:24] "POST /api/inspect HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:16:24] "GET /results?id=e96d937cd2814becbcebbf05f71509b8 HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:16:24] "GET /static/css/results.css HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:16:24] "GET /static/js/results.js HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:16:24] "GET /api/results/e96d937cd2814becbcebbf05f71509b8 HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:16:25] "GET /api/results/e96d937cd2814becbcebbf05f71509b8/images/panel_0.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:16:25] "GET /api/results/e96d937cd2814becbcebbf05f71509b8/images/mask_0.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:16:25] "GET /api/results/e96d937cd2814becbcebbf05f71509b8/images/mask_1.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:16:25] "GET /api/results/e96d937cd2814becbcebbf05f71509b8/images/mask_2.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:16:28] "GET /api/results/e96d937cd2814becbcebbf05f71509b8/images/panel_6.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:16:28] "GET /api/results/e96d937cd2814becbcebbf05f71509b8/images/panel_5.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:16:28] "GET /api/results/e96d937cd2814becbcebbf05f71509b8/images/panel_2.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:16:28] "GET /api/results/e96d937cd2814becbcebbf05f71509b8/images/panel_1.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:16:28] "GET /api/results/e96d937cd2814becbcebbf05f71509b8/images/panel_3.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:16:28] "GET /api/results/e96d937cd2814becbcebbf05f71509b8/images/panel_4.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:19:43] "GET /inspect HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:19:43] "GET /static/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:19:43] "GET /static/css/inspect.css HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:19:43] "GET /static/js/inspect.js HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:19:43] "GET /static/images/logo.svg HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:19:43] "GET /static/js/model_catalog.json HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:20:05] "POST /api/inspect HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:20:05] "GET /results?id=a4245a54ec8c472dabf117e0410cfc0e HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:20:05] "GET /static/js/results.js HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:20:05] "GET /static/css/results.css HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:20:06] "GET /api/results/a4245a54ec8c472dabf117e0410cfc0e HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:20:06] "GET /api/results/a4245a54ec8c472dabf117e0410cfc0e/images/mask_1.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:20:06] "GET /api/results/a4245a54ec8c472dabf117e0410cfc0e/images/panel_0.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:20:06] "GET /api/results/a4245a54ec8c472dabf117e0410cfc0e/images/mask_0.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:20:06] "GET /api/results/a4245a54ec8c472dabf117e0410cfc0e/images/mask_2.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:20:20] "GET /api/results/a4245a54ec8c472dabf117e0410cfc0e/images/panel_4.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:20:20] "GET /api/results/a4245a54ec8c472dabf117e0410cfc0e/images/panel_6.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:20:20] "GET /api/results/a4245a54ec8c472dabf117e0410cfc0e/images/panel_3.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:20:20] "GET /api/results/a4245a54ec8c472dabf117e0410cfc0e/images/panel_1.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:20:20] "GET /api/results/a4245a54ec8c472dabf117e0410cfc0e/images/panel_5.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:20:20] "GET /api/results/a4245a54ec8c472dabf117e0410cfc0e/images/panel_2.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:22:28] "GET /results?id=a4245a54ec8c472dabf117e0410cfc0e HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:22:28] "GET /static/js/results.js HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:22:28] "GET /static/css/results.css HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:22:28] "GET /api/results/a4245a54ec8c472dabf117e0410cfc0e HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:22:29] "GET /api/results/a4245a54ec8c472dabf117e0410cfc0e/images/panel_0.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:22:29] "GET /api/results/a4245a54ec8c472dabf117e0410cfc0e/images/mask_2.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:22:29] "GET /api/results/a4245a54ec8c472dabf117e0410cfc0e/images/mask_1.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:22:29] "GET /api/results/a4245a54ec8c472dabf117e0410cfc0e/images/mask_0.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:22:29] "GET /api/results/a4245a54ec8c472dabf117e0410cfc0e/images/panel_4.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:22:29] "GET /api/results/a4245a54ec8c472dabf117e0410cfc0e/images/panel_2.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:22:29] "GET /api/results/a4245a54ec8c472dabf117e0410cfc0e/images/panel_1.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:22:29] "GET /api/results/a4245a54ec8c472dabf117e0410cfc0e/images/panel_3.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:22:29] "GET /api/results/a4245a54ec8c472dabf117e0410cfc0e/images/panel_5.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:22:29] "GET /api/results/a4245a54ec8c472dabf117e0410cfc0e/images/panel_6.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:22:29] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+127.0.0.1 - - [12/Dec/2026 00:24:14] "GET /inspect HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:24:14] "GET /static/js/inspect.js HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:24:14] "GET /static/images/logo.svg HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:24:14] "GET /static/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:24:14] "GET /static/css/inspect.css HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:24:14] "GET /static/js/model_catalog.json HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:24:17] "GET /results HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:24:18] "GET /static/css/results.css HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:24:18] "GET /static/js/results.js HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:48:23] "GET /inspect HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:48:23] "GET /static/css/inspect.css HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:48:23] "GET /static/js/inspect.js HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:48:23] "GET /static/images/logo.svg HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:48:23] "GET /static/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:48:24] "GET /static/js/model_catalog.json HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:48:44] "POST /api/inspect HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:48:44] "GET /results?id=a57cc6a6e9df4f989b1d5ca965075034 HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:48:44] "GET /static/css/results.css HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:48:44] "GET /static/js/results.js HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:48:44] "GET /api/results/a57cc6a6e9df4f989b1d5ca965075034 HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:48:45] "GET /api/results/a57cc6a6e9df4f989b1d5ca965075034/images/panel_0.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:48:45] "GET /api/results/a57cc6a6e9df4f989b1d5ca965075034/images/panel_2.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:48:45] "GET /api/results/a57cc6a6e9df4f989b1d5ca965075034/images/panel_3.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:48:45] "GET /api/results/a57cc6a6e9df4f989b1d5ca965075034/images/panel_1.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:48:54] "GET /results HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:48:54] "GET /static/css/results.css HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:48:54] "GET /static/js/results.js HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:48:56] "GET /inspect HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:48:56] "GET /static/js/inspect.js HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:48:56] "GET /static/css/inspect.css HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:48:56] "GET /static/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:48:56] "GET /static/images/logo.svg HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:48:56] "GET /static/js/model_catalog.json HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:49:19] "POST /api/inspect HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:49:20] "GET /results?id=b5d86a5a430346b5a60368f4fcf1c125 HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:49:20] "GET /static/css/results.css HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:49:22] "GET /static/js/results.js HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:49:22] "GET /api/results/b5d86a5a430346b5a60368f4fcf1c125 HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:49:23] "GET /api/results/b5d86a5a430346b5a60368f4fcf1c125/images/panel_0.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:49:23] "GET /api/results/b5d86a5a430346b5a60368f4fcf1c125/images/mask_0.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:49:23] "GET /api/results/b5d86a5a430346b5a60368f4fcf1c125/images/mask_1.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:49:23] "GET /api/results/b5d86a5a430346b5a60368f4fcf1c125/images/mask_2.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:49:30] "GET /api/results/b5d86a5a430346b5a60368f4fcf1c125/images/panel_2.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:49:30] "GET /api/results/b5d86a5a430346b5a60368f4fcf1c125/images/panel_3.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:49:30] "GET /api/results/b5d86a5a430346b5a60368f4fcf1c125/images/panel_1.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:49:30] "GET /api/results/b5d86a5a430346b5a60368f4fcf1c125/images/panel_4.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:49:30] "GET /api/results/b5d86a5a430346b5a60368f4fcf1c125/images/panel_6.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 00:49:30] "GET /api/results/b5d86a5a430346b5a60368f4fcf1c125/images/panel_5.png HTTP/1.1" 200 -

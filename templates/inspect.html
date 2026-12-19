@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MIRSAD | Inspect</title>
+<link href="/static/images/logo.svg" rel="icon" type="image/svg+xml"/>
+<link href="/static/css/style.css" rel="stylesheet"/>
+<link href="/static/css/inspect.css" rel="stylesheet"/>
+<link href="{{ url_for('static', filename='css/mirsad-footer.css') }}" rel="stylesheet"/></head>
+<body class="inspect-page">
+<!-- Navigation -->
+<header class="navbar">
+<a class="brand" href="/">
+<img alt="MIRSAD Logo" src="/static/images/logo.svg"/>
+<span>MIRSAD</span>
+</a>
+<nav class="nav-links">
+<a href="/">Home</a>
+<a class="active" href="/inspect">Inspect</a>
+<a href="/results">Results</a>
+<a href="/about">About</a>
+</nav>
+</header>
+<!-- Compact Header -->
+<section class="inspect-banner">
+<div class="banner-content">
+<div class="banner-main">
+<div class="breadcrumb">
+                    INTELLIGENT ROAD INSPECTION
+                </div>
+<h1>Inspection Studio</h1>
+
+</div>
+<div aria-hidden="true" class="banner-decoration">
+<svg fill="none" stroke="currentColor" viewbox="0 0 180 120">
+<path d="M30 120L75 0
+                             M150 120L105 0" stroke-width="2"></path>
+<path d="M90 5V20
+                             M90 35V55
+                             M90 75V105" stroke-width="2"></path>
+<circle cx="90" cy="60" r="42" stroke-dasharray="5 7"></circle>
+<path d="M20 30V10H40
+                             M140 10H160V30
+                             M20 90V110H40
+                             M140 110H160V90" stroke-width="2"></path>
+</svg>
+</div>
+</div>
+</section>
+<main class="inspection-workspace">
+<form enctype="multipart/form-data" id="inspectionForm">
+<div class="inspection-grid">
+<!-- Image Panel -->
+<section class="studio-card image-card">
+<div class="card-heading">
+<div class="heading-icon">
+<svg fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24">
+<rect height="18" rx="3" width="18" x="3" y="3"></rect>
+<circle cx="8.5" cy="8.5" r="2"></circle>
+<path d="M3 17l5-5
+                                         4 4 4-6 5 6"></path>
+</svg>
+</div>
+<div>
+<h2>Road Image</h2>
+
+</div>
+</div>
+<input accept="image/jpeg,image/png" hidden="" id="imageInput" name="image" type="file"/>
+<div class="upload-zone" id="uploadZone">
+<div class="upload-icon-wrap">
+<svg class="upload-icon" fill="none" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24">
+<path d="M7 18H6
+                                a4 4 0 0 1 0-8
+                                6 6 0 0 1 11.5-2
+                                A5 5 0 0 1 18 18h-1"></path>
+<path d="M12 20V11
+                                         M8 15l4-4 4 4"></path>
+</svg>
+</div>
+<h3>Upload road image</h3>
+<p>Drag and drop your file here</p>
+<span class="upload-or">or</span>
+<button class="browse-button" id="browseButton" type="button">
+                            Browse Files
+                        </button>
+<span class="file-requirements">
+                            JPEG / PNG · Up to 10 MB
+                        </span>
+</div>
+<!-- Image Preview -->
+<div class="preview-container" hidden="" id="previewContainer">
+<img alt="Uploaded road image" id="imagePreview"/>
+<div class="image-information">
+<div>
+<strong id="imageName"></strong>
+<span id="imageDetails"></span>
+</div>
+<button class="secondary-button" id="changeImage" type="button">
+
+                                Change Image
+
+                            </button>
+</div>
+</div>
+<div class="image-note">
+<svg fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24">
+<circle cx="12" cy="12" r="9"></circle>
+<path d="M12 11v5M12 7v1"></path>
+</svg>
+<span>
+                            For best results, use a clear road image.
+                        </span>
+</div>
+<div class="error-message" hidden="" id="imageError" role="alert"></div>
+</section>
+<!-- Inspection Tasks -->
+<section class="studio-card task-card">
+<div class="card-heading">
+<div class="heading-icon">
+<svg fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24">
+<path d="M4 6H20
+                                         M4 12H20
+                                         M4 18H20"></path>
+<circle cx="8" cy="6" fill="white" r="2"></circle>
+<circle cx="16" cy="12" fill="white" r="2"></circle>
+<circle cx="10" cy="18" fill="white" r="2"></circle>
+</svg>
+</div>
+<div>
+<h2>Inspection Tasks</h2>
+
+</div>
+</div>
+<div class="task-list">
+<!-- Damage Type -->
+<label class="task-option">
+<input class="task-checkbox" type="checkbox" value="damage_type"/>
+<span class="task-symbol">
+<svg fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24">
+<path d="M3 9V3H9
+                                             M15 3H21V9
+                                             M3 15V21H9
+                                             M15 21H21V15"></path>
+<path d="M12 5L8 11
+                                             L15 13L10 19"></path>
+</svg>
+</span>
+<span class="task-text">
+<strong>Damage Type</strong>
+<small>Classify road damage</small>
+</span>
+<span class="task-count">27</span>
+<span class="task-indicator"></span>
+</label>
+<!-- Damage Severity -->
+<label class="task-option">
+<input class="task-checkbox" type="checkbox" value="damage_severity"/>
+<span class="task-symbol">
+<svg fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24">
+<path d="M4 18A9 9
+                                    0 1 1 20 18"></path>
+<path d="M12 13L17 8"></path>
+<circle cx="12" cy="13" r="1.5"></circle>
+</svg>
+</span>
+<span class="task-text">
+<strong>Damage Severity</strong>
+<small>Assess damage level</small>
+</span>
+<span class="task-count">8</span>
+<span class="task-indicator"></span>
+</label>
+<!-- Object Detection -->
+<label class="task-option">
+<input class="task-checkbox" type="checkbox" value="detection"/>
+<span class="task-symbol">
+<svg fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24">
+<path d="M3 9V3H9
+                                             M15 3H21V9
+                                             M3 15V21H9
+                                             M15 21H21V15"></path>
+<rect height="8" width="8" x="8" y="8"></rect>
+</svg>
+</span>
+<span class="task-text">
+<strong>Object Detection</strong>
+<small>Locate damaged regions</small>
+</span>
+<span class="task-count">3</span>
+<span class="task-indicator"></span>
+</label>
+<!-- Segmentation -->
+<label class="task-option">
+<input class="task-checkbox" type="checkbox" value="segmentation"/>
+<span class="task-symbol">
+<svg fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24">
+<path d="M12 3L21 8
+                                    L12 13L3 8Z"></path>
+<path d="M3 12L12 17L21 12
+                                             M3 16L12 21L21 16"></path>
+</svg>
+</span>
+<span class="task-text">
+<strong>Segmentation</strong>
+<small>Map damaged pixels</small>
+</span>
+<span class="task-count">3</span>
+<span class="task-indicator"></span>
+</label>
+<!-- Fusion -->
+<label class="task-option">
+<input class="task-checkbox" type="checkbox" value="fusion"/>
+<span class="task-symbol">
+<svg fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24">
+<circle cx="5" cy="5" r="3"></circle>
+<circle cx="19" cy="5" r="3"></circle>
+<circle cx="12" cy="19" r="3"></circle>
+<path d="M7 7L11 16
+                                             M17 7L13 16"></path>
+</svg>
+</span>
+<span class="task-text">
+<strong>Fusion</strong>
+<small>Combine model intelligence</small>
+</span>
+<span class="task-count">2</span>
+<span class="task-indicator"></span>
+</label>
+</div>
+</section>
+</div>
+<!-- Model Selection -->
+<section class="studio-card models-card">
+<div class="models-header">
+<div class="card-heading">
+<div class="heading-icon">
+<svg fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24">
+<rect height="7" rx="1.5" width="7" x="3" y="3"></rect>
+<rect height="7" rx="1.5" width="7" x="14" y="3"></rect>
+<rect height="7" rx="1.5" width="7" x="3" y="14"></rect>
+<rect height="7" rx="1.5" width="7" x="14" y="14"></rect>
+</svg>
+</div>
+<div>
+<h2>Model Selection</h2>
+
+</div>
+</div>
+<div class="selection-actions">
+<button id="selectAllModels" type="button">
+                            Select All
+                        </button>
+<button id="clearAllModels" type="button">
+                            Clear
+                        </button>
+</div>
+</div>
+<div id="modelContainer">
+<div class="empty-models">
+<h3>Explore available models</h3>
+<p>
+                            Select an inspection task
+                            to get started.
+                        </p>
+</div>
+</div>
+</section>
+<!-- Error Messages -->
+<div class="error-message" hidden="" id="inspectionError" role="alert"></div>
+<!-- Inspection Control Bar -->
+<section class="inspection-summary">
+<div class="summary-content">
+<div class="summary-icon">
+<svg fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24">
+<path d="M13 2L4 14H11
+                                     L10 22L20 10H13Z"></path>
+</svg>
+</div>
+<div>
+<h3>Inspection Configuration</h3>
+<p id="selectionSummary">
+                            0 tasks selected · 0 models selected
+                        </p>
+</div>
+</div>
+<button class="run-button" disabled="" id="runInspection" type="submit">
+
+                    Run Inspection
+                    <span>→</span>
+</button>
+</section>
+</form>
+</main>
+<!-- Loading Screen -->
+<div aria-live="polite" class="loading-overlay" hidden="" id="loadingOverlay" role="status">
+<div class="loading-card">
+<img alt="MIRSAD" src="/static/images/logo.svg"/>
+<div class="loading-spinner"></div>
+<h2>Analyzing Your Road Image</h2>
+<p>
+                MIRSAD is running your selected models.
+            </p>
+<span>
+                Processing time depends on the selected models.
+            </span>
+</div>
+</div>
+<footer class="mirsad-unified-footer">
+<div class="mirsad-footer-brand">MIRSAD</div>
+<div class="mirsad-footer-university">
+        King Abdulaziz University · Artificial Intelligence II
+    </div>
+</footer>
+<script src="/static/js/inspect.js"></script>
+</body>
+</html>

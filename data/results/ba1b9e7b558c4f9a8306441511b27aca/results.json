@@ -1,0 +1,377 @@
+{
+    "result_id": "ba1b9e7b558c4f9a8306441511b27aca",
+    "selected_models": [
+        "Joud ResNet50 Transfer Learning",
+        "Joud ResNet50 Fine-Tuning",
+        "Joud ResNet50 Improved",
+        "Hoda EfficientNet Transfer Learning",
+        "Hoda EfficientNet Fine-Tuning",
+        "Hoda EfficientNet Improved",
+        "Hoda EfficientNet Final",
+        "Lama MobileNetV2 Transfer Learning",
+        "Lama MobileNetV2 Fine-Tuning",
+        "Lama MobileNetV2 Improved",
+        "Lama MobileNetV2 Final",
+        "Joud CNN without Dropout",
+        "Joud CNN with Dropout",
+        "Joud HOG KNN",
+        "Joud HOG SVM",
+        "Joud HOG ANN",
+        "Joud Gabor KNN",
+        "Joud Gabor SVM",
+        "Joud Gabor ANN",
+        "Hoda CNN without Dropout",
+        "Hoda CNN with Dropout",
+        "Hoda LBP KNN",
+        "Hoda LBP SVM",
+        "Hoda LBP ANN",
+        "Hoda ORB KNN",
+        "Hoda ORB SVM",
+        "Hoda ORB ANN",
+        "Lama CNN without Dropout",
+        "Lama CNN with Dropout",
+        "Lama HOG KNN",
+        "Lama HOG SVM",
+        "Lama HOG ANN",
+        "Lama SIFT KNN",
+        "Lama SIFT SVM",
+        "Lama SIFT ANN",
+        "YOLOv8n",
+        "RetinaNet",
+        "SSD300",
+        "MobileNetV2 U-Net",
+        "FCN-ResNet50",
+        "U-Net ResNet34",
+        "Feature Fusion",
+        "Model Fusion"
+    ],
+    "successful_models": 43,
+    "predictions": {
+        "damage_type": {
+            "Joud ResNet50 Transfer Learning": {
+                "label": "Surface Erosion",
+                "confidence": 0.698337197303772
+            },
+            "Joud ResNet50 Fine-Tuning": {
+                "label": "Surface Erosion",
+                "confidence": 0.881095290184021
+            },
+            "Joud ResNet50 Improved": {
+                "label": "Surface Erosion",
+                "confidence": 0.9206551909446716
+            },
+            "Hoda EfficientNet Transfer Learning": {
+                "label": "Pothole",
+                "confidence": 0.8227768540382385
+            },
+            "Hoda EfficientNet Fine-Tuning": {
+                "label": "Pothole",
+                "confidence": 0.8319692015647888
+            },
+            "Hoda EfficientNet Improved": {
+                "label": "Pothole",
+                "confidence": 0.6602584719657898
+            },
+            "Hoda EfficientNet Final": {
+                "label": "Pothole",
+                "confidence": 0.7081814408302307
+            },
+            "Lama MobileNetV2 Transfer Learning": {
+                "label": "Surface Erosion",
+                "confidence": 0.5009002089500427
+            },
+            "Lama MobileNetV2 Fine-Tuning": {
+                "label": "Surface Erosion",
+                "confidence": 0.8957908153533936
+            },
+            "Lama MobileNetV2 Improved": {
+                "label": "Surface Erosion",
+                "confidence": 0.6370931267738342
+            },
+            "Lama MobileNetV2 Final": {
+                "label": "Surface Erosion",
+                "confidence": 0.6560708284378052
+            },
+            "Joud CNN without Dropout": {
+                "label": "Pothole",
+                "confidence": 1.0
+            },
+            "Joud CNN with Dropout": {
+                "label": "Pothole",
+                "confidence": 0.9999997615814209
+            },
+            "Joud HOG KNN": {
+                "label": "Surface Erosion",
+                "confidence": 0.8
+            },
+            "Joud HOG SVM": {
+                "label": "Pothole",
+                "confidence": 0.899135557275645
+            },
+            "Joud HOG ANN": {
+                "label": "Pothole",
+                "confidence": 0.9814898371696472
+            },
+            "Joud Gabor KNN": {
+                "label": "Pothole",
+                "confidence": 0.6
+            },
+            "Joud Gabor SVM": {
+                "label": "Pothole",
+                "confidence": 0.8698810030053025
+            },
+            "Joud Gabor ANN": {
+                "label": "Pothole",
+                "confidence": 0.9336555004119873
+            },
+            "Hoda CNN without Dropout": {
+                "label": "Pothole",
+                "confidence": 1.0
+            },
+            "Hoda CNN with Dropout": {
+                "label": "Pothole",
+                "confidence": 0.996833860874176
+            },
+            "Hoda LBP KNN": {
+                "label": "Surface Erosion",
+                "confidence": 0.6719058692241946
+            },
+            "Hoda LBP SVM": {
+                "label": "Surface Erosion",
+                "confidence": 0.7678225236500679
+            },
+            "Hoda LBP ANN": {
+                "label": "Surface Erosion",
+                "confidence": 0.5338932198302636
+            },
+            "Hoda ORB KNN": {
+                "label": "Pothole",
+                "confidence": 0.6263674014711447
+            },
+            "Hoda ORB SVM": {
+                "label": "Pothole",
+                "confidence": 0.7848235245389787
+            },
+            "Hoda ORB ANN": {
+                "label": "Pothole",
+                "confidence": 0.9420159543857319
+            }
+        },
+        "damage_severity": {
+            "Lama CNN without Dropout": {
+                "label": "Normal",
+                "confidence": 0.4894144535064697
+            },
+            "Lama CNN with Dropout": {
+                "label": "Minor_Damage",
+                "confidence": 0.9815896153450012
+            },
+            "Lama HOG KNN": {
+                "label": "Minor_Damage",
+                "confidence": 0.45454545454545453
+            },
+            "Lama HOG SVM": {
+                "label": "Minor_Damage",
+                "confidence": 0.4778466063489766
+            },
+            "Lama HOG ANN": {
+                "label": "Normal",
+                "confidence": 1.0
+            },
+            "Lama SIFT KNN": {
+                "label": "Major_Damage",
+                "confidence": 0.8888888888888888
+            },
+            "Lama SIFT SVM": {
+                "label": "Major_Damage",
+                "confidence": 0.9098478089176716
+            },
+            "Lama SIFT ANN": {
+                "label": "Major_Damage",
+                "confidence": 0.9883610606193542
+            }
+        },
+        "fusion": {
+            "Feature Fusion": {
+                "label": "Pothole",
+                "confidence": 0.8606661590880164
+            },
+            "Model Fusion": {
+                "label": "Pothole",
+                "confidence": 0.7260759472846985,
+                "probabilities": {
+                    "Crack": 0.027989663183689117,
+                    "Pothole": 0.7260759472846985,
+                    "Surface Erosion": 0.2459344118833542
+                },
+                "inference_ms": 10665.071048000755
+            }
+        }
+    },
+    "detection": {
+        "YOLOv8n": [
+            {
+                "label": "pothole",
+                "confidence": 0.3593057692050934,
+                "box": [
+                    418.62347412109375,
+                    278.7308654785156,
+                    525.5865478515625,
+                    390.68963623046875
+                ]
+            },
+            {
+                "label": "pothole",
+                "confidence": 0.2885834872722626,
+                "box": [
+                    584.8324584960938,
+                    223.03944396972656,
+                    642.5911865234375,
+                    271.1740417480469
+                ]
+            }
+        ],
+        "RetinaNet": [],
+        "SSD300": [
+            {
+                "label": "Crack",
+                "confidence": 0.49208346009254456,
+                "box": [
+                    0.0,
+                    263.406982421875,
+                    607.558349609375,
+                    663.3571166992188
+                ]
+            },
+            {
+                "label": "Crack",
+                "confidence": 0.48769569396972656,
+                "box": [
+                    375.2628173828125,
+                    206.133056640625,
+                    900.0,
+                    658.8721923828125
+                ]
+            },
+            {
+                "label": "Crack",
+                "confidence": 0.33643653988838196,
+                "box": [
+                    88.02589416503906,
+                    229.63893127441406,
+                    608.0596313476562,
+                    484.88916015625
+                ]
+            },
+            {
+                "label": "Crack",
+                "confidence": 0.2541006803512573,
+                "box": [
+                    0.0,
+                    223.13531494140625,
+                    338.6272888183594,
+                    423.3132629394531
+                ]
+            }
+        ]
+    },
+    "segmentation": {
+        "MobileNetV2 U-Net": {
+            "damage_percentage": 0.021696252465483234,
+            "mask_url": "/api/results/ba1b9e7b558c4f9a8306441511b27aca/images/mask_0.png"
+        },
+        "FCN-ResNet50": {
+            "damage_percentage": 3.6563116370808677,
+            "mask_url": "/api/results/ba1b9e7b558c4f9a8306441511b27aca/images/mask_1.png"
+        },
+        "U-Net ResNet34": {
+            "damage_percentage": 5.0618014464168315,
+            "mask_url": "/api/results/ba1b9e7b558c4f9a8306441511b27aca/images/mask_2.png"
+        }
+    },
+    "panels": [
+        {
+            "title": "Original",
+            "filename": "panel_0.png",
+            "url": "/api/results/ba1b9e7b558c4f9a8306441511b27aca/images/panel_0.png"
+        },
+        {
+            "title": "YOLOv8n · 2 boxes",
+            "filename": "panel_1.png",
+            "url": "/api/results/ba1b9e7b558c4f9a8306441511b27aca/images/panel_1.png"
+        },
+        {
+            "title": "RetinaNet · 0 boxes",
+            "filename": "panel_2.png",
+            "url": "/api/results/ba1b9e7b558c4f9a8306441511b27aca/images/panel_2.png"
+        },
+        {
+            "title": "SSD300 · 4 boxes",
+            "filename": "panel_3.png",
+            "url": "/api/results/ba1b9e7b558c4f9a8306441511b27aca/images/panel_3.png"
+        },
+        {
+            "title": "MobileNetV2 U-Net · 0.02% damage",
+            "filename": "panel_4.png",
+            "url": "/api/results/ba1b9e7b558c4f9a8306441511b27aca/images/panel_4.png"
+        },
+        {
+            "title": "FCN-ResNet50 · 3.66% damage",
+            "filename": "panel_5.png",
+            "url": "/api/results/ba1b9e7b558c4f9a8306441511b27aca/images/panel_5.png"
+        },
+        {
+            "title": "U-Net ResNet34 · 5.06% damage",
+            "filename": "panel_6.png",
+            "url": "/api/results/ba1b9e7b558c4f9a8306441511b27aca/images/panel_6.png"
+        }
+    ],
+    "timings_ms": {
+        "Joud ResNet50 Transfer Learning": 972.69,
+        "Joud ResNet50 Fine-Tuning": 625.33,
+        "Joud ResNet50 Improved": 624.85,
+        "Hoda EfficientNet Transfer Learning": 498.05,
+        "Hoda EfficientNet Fine-Tuning": 482.44,
+        "Hoda EfficientNet Improved": 631.73,
+        "Hoda EfficientNet Final": 667.61,
+        "Lama MobileNetV2 Transfer Learning": 420.33,
+        "Lama MobileNetV2 Fine-Tuning": 278.43,
+        "Lama MobileNetV2 Improved": 278.06,
+        "Lama MobileNetV2 Final": 273.93,
+        "Joud CNN without Dropout": 77.77,
+        "Joud CNN with Dropout": 59.44,
+        "Joud HOG KNN": 115.84,
+        "Joud HOG SVM": 63.21,
+        "Joud HOG ANN": 55.54,
+        "Joud Gabor KNN": 46.43,
+        "Joud Gabor SVM": 39.25,
+        "Joud Gabor ANN": 46.21,
+        "Hoda CNN without Dropout": 185.17,
+        "Hoda CNN with Dropout": 124.58,
+        "Hoda LBP KNN": 110.23,
+        "Hoda LBP SVM": 102.02,
+        "Hoda LBP ANN": 101.26,
+        "Hoda ORB KNN": 32.56,
+        "Hoda ORB SVM": 30.41,
+        "Hoda ORB ANN": 29.74,
+        "Lama CNN without Dropout": 68.73,
+        "Lama CNN with Dropout": 74.75,
+        "Lama HOG KNN": 1109.15,
+        "Lama HOG SVM": 1353.14,
+        "Lama HOG ANN": 261.97,
+        "Lama SIFT KNN": 144.59,
+        "Lama SIFT SVM": 190.07,
+        "Lama SIFT ANN": 197.75,
+        "YOLOv8n": 329.72,
+        "RetinaNet": 2754.53,
+        "SSD300": 1325.32,
+        "MobileNetV2 U-Net": 509.97,
+        "FCN-ResNet50": 1370.13,
+        "U-Net ResNet34": 516.25,
+        "Feature Fusion": 814.94,
+        "Model Fusion": 10665.18
+    },
+    "analysis_ms": 64428.98,
+    "cache_reused": true,
+    "errors": {}
+}

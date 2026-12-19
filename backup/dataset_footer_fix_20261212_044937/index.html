@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MIRSAD | Home</title>
+<link href="/static/images/logo.svg" rel="icon" type="image/svg+xml"/>
+<link href="/static/css/style.css" rel="stylesheet"/>
+</head>
+<body class="home-page">
+<!-- Navigation Bar -->
+<header class="navbar">
+<a class="brand" href="/">
+<img alt="MIRSAD Logo" src="/static/images/logo.svg"/>
+<span>MIRSAD</span>
+</a>
+<nav class="nav-links">
+<a class="active" href="/">Home</a>
+<a href="/inspect">Inspect</a>
+<a href="/results">Results</a>
+<a href="/about">About</a>
+</nav>
+</header>
+<!-- Cinematic Hero Section -->
+<main>
+<section aria-label="Road slideshow" class="hero">
+<!-- Six Background Images -->
+<div class="hero-slides">
+<div class="hero-slide active" style="background-image:
+                     url('/static/images/hero/hero_01.jpg')">
+</div>
+<div class="hero-slide" style="background-image:
+                     url('/static/images/hero/hero_02.jpg')">
+</div>
+<div class="hero-slide" style="background-image:
+                     url('/static/images/hero/hero_03.jpg')">
+</div>
+<div class="hero-slide" style="background-image:
+                     url('/static/images/hero/hero_04.jpg')">
+</div>
+<div class="hero-slide" style="background-image:
+                     url('/static/images/hero/hero_05.jpg')">
+</div>
+<div class="hero-slide" style="background-image:
+                     url('/static/images/hero/hero_06.jpg')">
+</div>
+</div>
+<!-- Dark Overlay -->
+<div class="hero-overlay"></div>
+<!-- Fixed Hero Text -->
+<div class="hero-content">
+<span class="hero-eyebrow">
+                    INTELLIGENT ROAD INSPECTION
+                </span>
+<h1>
+                    A Clearer Vision<br/>
+                    for Every Road.
+                </h1>
+<p>
+                    Intelligent road damage inspection
+                    powered by artificial intelligence
+                    and computer vision.
+                </p>
+<a class="hero-button" href="/inspect">
+                    Start Inspection
+                    <span>→</span>
+</a>
+</div>
+<!-- Navigation Arrows -->
+<button aria-label="Previous image" class="slider-arrow prev" id="prevSlide">
+                ❮
+            </button>
+<button aria-label="Next image" class="slider-arrow next" id="nextSlide">
+                ❯
+            </button>
+<!-- Slide Indicators -->
+<div class="slider-dots">
+<button aria-label="Image 1" class="dot active" data-slide="0"></button>
+<button aria-label="Image 2" class="dot" data-slide="1"></button>
+<button aria-label="Image 3" class="dot" data-slide="2"></button>
+<button aria-label="Image 4" class="dot" data-slide="3"></button>
+<button aria-label="Image 5" class="dot" data-slide="4"></button>
+<button aria-label="Image 6" class="dot" data-slide="5"></button>
+</div>
+<button aria-label="Pause slideshow" class="slider-pause" id="toggleSlideshow">
+                ❚❚
+            </button>
+</section>
+</main>
+<script src="/static/js/slider.js"></script>
+<footer class="site-footer">
+<div class="footer-content">
+<strong>MIRSAD</strong>
+<p>A Clearer Vision for Every Road.</p>
+<span>CPCS432 · Artificial Intelligence II</span>
+</div>
+</footer></body>
+</html>

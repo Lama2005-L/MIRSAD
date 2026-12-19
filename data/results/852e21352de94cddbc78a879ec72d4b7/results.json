@@ -1,0 +1,59 @@
+{
+    "result_id": "852e21352de94cddbc78a879ec72d4b7",
+    "selected_models": [
+        "MobileNetV2 U-Net",
+        "FCN-ResNet50",
+        "U-Net ResNet34"
+    ],
+    "successful_models": 3,
+    "predictions": {
+        "damage_type": {},
+        "damage_severity": {},
+        "fusion": {}
+    },
+    "detection": {},
+    "segmentation": {
+        "MobileNetV2 U-Net": {
+            "damage_percentage": 0.0,
+            "mask_url": "/api/results/852e21352de94cddbc78a879ec72d4b7/images/mask_0.png"
+        },
+        "FCN-ResNet50": {
+            "damage_percentage": 9.683630255704662,
+            "mask_url": "/api/results/852e21352de94cddbc78a879ec72d4b7/images/mask_1.png"
+        },
+        "U-Net ResNet34": {
+            "damage_percentage": 6.932705537587334,
+            "mask_url": "/api/results/852e21352de94cddbc78a879ec72d4b7/images/mask_2.png"
+        }
+    },
+    "panels": [
+        {
+            "title": "Original",
+            "filename": "panel_0.png",
+            "url": "/api/results/852e21352de94cddbc78a879ec72d4b7/images/panel_0.png"
+        },
+        {
+            "title": "MobileNetV2 U-Net · 0.00% damage",
+            "filename": "panel_1.png",
+            "url": "/api/results/852e21352de94cddbc78a879ec72d4b7/images/panel_1.png"
+        },
+        {
+            "title": "FCN-ResNet50 · 9.68% damage",
+            "filename": "panel_2.png",
+            "url": "/api/results/852e21352de94cddbc78a879ec72d4b7/images/panel_2.png"
+        },
+        {
+            "title": "U-Net ResNet34 · 6.93% damage",
+            "filename": "panel_3.png",
+            "url": "/api/results/852e21352de94cddbc78a879ec72d4b7/images/panel_3.png"
+        }
+    ],
+    "timings_ms": {
+        "MobileNetV2 U-Net": 648.31,
+        "FCN-ResNet50": 1399.54,
+        "U-Net ResNet34": 360.65
+    },
+    "analysis_ms": 4936.05,
+    "cache_reused": true,
+    "errors": {}
+}

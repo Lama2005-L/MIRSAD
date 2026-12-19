@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MIRSAD | Home</title>
+
+    <link rel="icon" href="/static/images/logo.svg"
+          type="image/svg+xml">
+
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body class="home-page">
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+
+        <a href="/" class="brand">
+            <img src="/static/images/logo.svg"
+                 alt="MIRSAD Logo">
+            <span>MIRSAD</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="/" class="active">Home</a>
+            <a href="/inspect">Inspect</a>
+            <a href="/results">Results</a>
+            <a href="/about">About</a>
+        </nav>
+
+    </header>
+
+    <!-- Cinematic Hero Section -->
+    <main>
+
+        <section class="hero" aria-label="Road slideshow">
+
+            <!-- Six Background Images -->
+            <div class="hero-slides">
+
+                <div class="hero-slide active"
+                     style="background-image:
+                     url('/static/images/hero/hero_01.jpg')">
+                </div>
+
+                <div class="hero-slide"
+                     style="background-image:
+                     url('/static/images/hero/hero_02.jpg')">
+                </div>
+
+                <div class="hero-slide"
+                     style="background-image:
+                     url('/static/images/hero/hero_03.jpg')">
+                </div>
+
+                <div class="hero-slide"
+                     style="background-image:
+                     url('/static/images/hero/hero_04.jpg')">
+                </div>
+
+                <div class="hero-slide"
+                     style="background-image:
+                     url('/static/images/hero/hero_05.jpg')">
+                </div>
+
+                <div class="hero-slide"
+                     style="background-image:
+                     url('/static/images/hero/hero_06.jpg')">
+                </div>
+
+            </div>
+
+            <!-- Dark Overlay -->
+            <div class="hero-overlay"></div>
+
+            <!-- Fixed Hero Text -->
+            <div class="hero-content">
+
+                <span class="hero-eyebrow">
+                    INTELLIGENT ROAD INSPECTION
+                </span>
+
+                <h1>
+                    A Clearer Vision<br>
+                    for Every Road.
+                </h1>
+
+                <p>
+                    Intelligent road damage inspection
+                    powered by artificial intelligence
+                    and computer vision.
+                </p>
+
+                <a href="/inspect" class="hero-button">
+                    Start Inspection
+                    <span>&#8594;</span>
+                </a>
+
+            </div>
+
+            <!-- Navigation Arrows -->
+            <button class="slider-arrow prev"
+                    id="prevSlide"
+                    aria-label="Previous image">
+                &#10094;
+            </button>
+
+            <button class="slider-arrow next"
+                    id="nextSlide"
+                    aria-label="Next image">
+                &#10095;
+            </button>
+
+            <!-- Slide Indicators -->
+            <div class="slider-dots">
+                <button class="dot active" data-slide="0"
+                        aria-label="Image 1"></button>
+                <button class="dot" data-slide="1"
+                        aria-label="Image 2"></button>
+                <button class="dot" data-slide="2"
+                        aria-label="Image 3"></button>
+                <button class="dot" data-slide="3"
+                        aria-label="Image 4"></button>
+                <button class="dot" data-slide="4"
+                        aria-label="Image 5"></button>
+                <button class="dot" data-slide="5"
+                        aria-label="Image 6"></button>
+            </div>
+
+            <button id="toggleSlideshow"
+                    class="slider-pause"
+                    aria-label="Pause slideshow">
+                &#10074;&#10074;
+            </button>
+
+        </section>
+
+    </main>
+
+    <script src="/static/js/slider.js"></script>
+
+</body>
+</html>

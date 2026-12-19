@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Results | MIRSAD</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="{{ url_for('static', filename='css/results.css') }}" rel="stylesheet"/>
+<link href="{{ url_for('static', filename='css/mirsad-footer.css') }}" rel="stylesheet"/></head>
+<body>
+<!-- Navigation -->
+<header class="site-header">
+<nav class="navigation">
+<a class="brand" href="/">
+<svg aria-hidden="true" class="brand-icon" viewbox="0 0 48 48">
+<path d="M5 43 L17 5 H31 L43 43" fill="none" stroke="#172733" stroke-width="4"></path>
+<path d="M24 8 V43" stroke="#B94436" stroke-dasharray="7 5" stroke-width="3"></path>
+</svg>
+<span>MIRSAD</span>
+</a>
+<div class="nav-links">
+<a href="/">Home</a>
+<a href="/inspect">Inspect</a>
+<a class="active" href="/results">Results</a>
+<a href="/about">About</a>
+</div>
+</nav>
+</header>
+<!-- Page Banner -->
+<section class="results-hero">
+<div aria-hidden="true" class="road-motif"></div>
+<div class="hero-content">
+<span class="eyebrow">
+                INTELLIGENT ROAD ANALYSIS
+            </span>
+<h1>Inspection Results</h1>
+<p>
+                From road imagery to meaningful insights.
+            </p>
+</div>
+<a class="new-inspection-btn" href="/inspect">
+<span>+</span>
+            New Inspection
+
+        </a>
+</section>
+<!-- Main Dashboard -->
+<main class="dashboard-container">
+<div id="inspection-view">
+<!-- Loading State -->
+<div class="state-card" id="results-loading" role="status">
+<div class="spinner"></div>
+<h3>Loading inspection results</h3>
+<p>Retrieving your analysis.</p>
+</div>
+<!-- Empty State -->
+<div class="state-card" hidden="" id="results-empty">
+<span class="state-symbol">
+                    ⌖
+                </span>
+<h3>No inspection results yet</h3>
+<p>
+                    Upload a road image and select your
+                    models to begin an inspection.
+                </p>
+<a class="primary-btn" href="/inspect">
+                    Start Inspection
+                </a>
+</div>
+<!-- Error State -->
+<div class="state-card error-state" hidden="" id="results-error" role="alert">
+<h3>Unable to load results</h3>
+<p id="error-message"></p>
+<a class="primary-btn" href="/inspect">
+                    Return to Inspection
+                </a>
+</div>
+<!-- Actual Results -->
+<div hidden="" id="results-content">
+<!-- Compact Inspection Status -->
+<div class="inspection-status" id="inspection-status">
+<div class="status-main">
+<span class="status-dot"></span>
+<div>
+<strong id="status-title">
+                Inspection Completed
+            </strong>
+<p hidden="" id="status-description"></p>
+</div>
+</div>
+<div class="status-metrics">
+<span id="completed-count"></span>
+<span class="status-separator"></span>
+<span id="total-time"></span>
+</div>
+</div>
+<!-- Adaptive Inspection Overview -->
+<section class="overview-grid" id="adaptive-overview">
+<article class="dashboard-card original-card">
+<div class="card-heading">
+<span class="section-kicker">
+                INPUT IMAGE
+            </span>
+<h2>Original Road Image</h2>
+</div>
+<div class="original-image-frame">
+<img alt="Uploaded road image" id="original-image"/>
+</div>
+</article>
+<article class="dashboard-card summary-card" id="adaptive-summary">
+<div class="card-heading" id="summary-heading">
+<span class="section-kicker">
+                ANALYSIS OVERVIEW
+            </span>
+<h2>Inspection Summary</h2>
+</div>
+<div id="inspection-summary"></div>
+<div class="task-tags" id="selected-tasks"></div>
+<div hidden="" id="single-model-result"></div>
+</article>
+</section>
+<!-- Damage Type -->
+<section class="result-section" hidden="" id="damage-type-section">
+<div class="section-heading">
+<span class="section-kicker">
+                            CLASSIFICATION
+                        </span>
+<h2>Damage Type</h2>
+<p>
+                            Road damage predictions from selected models.
+                        </p>
+</div>
+<div class="prediction-grid" id="damage-type-results"></div>
+</section>
+<!-- Damage Severity -->
+<section class="result-section" hidden="" id="damage-severity-section">
+<div class="section-heading">
+<span class="section-kicker">
+                            CLASSIFICATION
+                        </span>
+<h2>Damage Severity</h2>
+<p>
+                            Severity predictions from selected models.
+                        </p>
+</div>
+<div class="prediction-grid" id="damage-severity-results"></div>
+</section>
+<!-- Object Detection -->
+<section class="result-section" hidden="" id="detection-section">
+<div class="section-heading">
+<span class="section-kicker">
+                            OBJECT LOCALIZATION
+                        </span>
+<h2>Object Detection</h2>
+<p>
+                            Compare detected damage regions and confidence scores.
+                        </p>
+</div>
+<div class="visual-results-grid" id="detection-results"></div>
+</section>
+<!-- Segmentation -->
+<section class="result-section" hidden="" id="segmentation-section">
+<div class="section-heading">
+<span class="section-kicker">
+                            PIXEL-LEVEL ANALYSIS
+                        </span>
+<h2>Damage Segmentation</h2>
+<p>
+                            Compare pixel-level predictions and affected image areas.
+                        </p>
+</div>
+<div class="visual-results-grid" id="segmentation-results"></div>
+</section>
+<!-- Fusion -->
+<section class="result-section" hidden="" id="fusion-section">
+<div class="section-heading">
+<span class="section-kicker">
+                            COMBINED INTELLIGENCE
+                        </span>
+<h2>Fusion Results</h2>
+<p>
+                            Predictions from combined features
+                            and model ensembles.
+                        </p>
+</div>
+<div class="prediction-grid" id="fusion-results"></div>
+</section>
+<!-- Inference Timing -->
+<section class="result-section" hidden="" id="timing-section">
+<div class="section-heading">
+<span class="section-kicker">
+                            EXECUTION PERFORMANCE
+                        </span>
+<h2>Inference Time Comparison</h2>
+<p>
+                            Compare processing times across selected models.
+                        </p>
+</div>
+<div class="dashboard-card">
+<div class="timing-chart" id="timing-results"></div>
+</div>
+</section>
+<!-- Partial Errors -->
+<section class="result-section" hidden="" id="partial-errors-section">
+<div class="dashboard-card">
+<h2>Inspection Notices</h2>
+<div id="partial-errors"></div>
+</div>
+</section>
+<!-- Interpretation and Download -->
+<div class="results-bottom-bar">
+<div class="interpretation-note">
+<strong>AI-generated analysis</strong>
+<p>
+            Confidence is not test accuracy.
+            Results are for educational use only.
+        </p>
+</div>
+<button class="secondary-btn" id="download-results">
+<svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="18">
+<path d="M12 3v12"></path>
+<path d="m7 10 5 5 5-5"></path>
+<path d="M4 16v4h16v-4"></path>
+</svg>
+
+        Download Results
+
+    </button>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="mirsad-unified-footer">
+<div class="mirsad-footer-brand">MIRSAD</div>
+<div class="mirsad-footer-university">
+        King Abdulaziz University · Artificial Intelligence II
+    </div>
+<div aria-hidden="true"></div>
+</footer>
+<script defer="" src="{{ url_for('static', filename='js/results.js') }}"></script>
+</body>
+</html>

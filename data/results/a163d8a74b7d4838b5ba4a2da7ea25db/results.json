@@ -1,0 +1,127 @@
+{
+    "result_id": "a163d8a74b7d4838b5ba4a2da7ea25db",
+    "selected_models": [
+        "Hoda EfficientNet Improved",
+        "Joud CNN without Dropout",
+        "Lama SIFT SVM",
+        "YOLOv8n",
+        "FCN-ResNet50",
+        "U-Net ResNet34",
+        "Model Fusion",
+        "Feature Fusion"
+    ],
+    "successful_models": 8,
+    "predictions": {
+        "damage_type": {
+            "Hoda EfficientNet Improved": {
+                "label": "Pothole",
+                "confidence": 0.9076156616210938
+            },
+            "Joud CNN without Dropout": {
+                "label": "Pothole",
+                "confidence": 1.0
+            }
+        },
+        "damage_severity": {
+            "Lama SIFT SVM": {
+                "label": "Major_Damage",
+                "confidence": 0.7480046488497392
+            }
+        },
+        "fusion": {
+            "Model Fusion": {
+                "label": "Pothole",
+                "confidence": 0.8996375203132629,
+                "probabilities": {
+                    "Crack": 0.006970370654016733,
+                    "Pothole": 0.8996375203132629,
+                    "Surface Erosion": 0.09339205175638199
+                },
+                "inference_ms": 12958.945959000175
+            },
+            "Feature Fusion": {
+                "label": "Pothole",
+                "confidence": 0.9185230872924598
+            }
+        }
+    },
+    "detection": {
+        "YOLOv8n": [
+            {
+                "label": "pothole",
+                "confidence": 0.3895418047904968,
+                "box": [
+                    130.2105712890625,
+                    25.93665313720703,
+                    187.33706665039062,
+                    44.69820022583008
+                ]
+            },
+            {
+                "label": "pothole",
+                "confidence": 0.36204490065574646,
+                "box": [
+                    125.8427505493164,
+                    22.535005569458008,
+                    206.36087036132812,
+                    49.166343688964844
+                ]
+            },
+            {
+                "label": "crack",
+                "confidence": 0.2524462938308716,
+                "box": [
+                    0.0,
+                    82.95169830322266,
+                    248.86439514160156,
+                    247.0
+                ]
+            }
+        ]
+    },
+    "segmentation": {
+        "FCN-ResNet50": {
+            "damage_percentage": 9.47613789719053,
+            "mask_url": "/api/results/a163d8a74b7d4838b5ba4a2da7ea25db/images/mask_0.png"
+        },
+        "U-Net ResNet34": {
+            "damage_percentage": 9.549748497116918,
+            "mask_url": "/api/results/a163d8a74b7d4838b5ba4a2da7ea25db/images/mask_1.png"
+        }
+    },
+    "panels": [
+        {
+            "title": "Original",
+            "filename": "panel_0.png",
+            "url": "/api/results/a163d8a74b7d4838b5ba4a2da7ea25db/images/panel_0.png"
+        },
+        {
+            "title": "YOLOv8n · 3 boxes",
+            "filename": "panel_1.png",
+            "url": "/api/results/a163d8a74b7d4838b5ba4a2da7ea25db/images/panel_1.png"
+        },
+        {
+            "title": "FCN-ResNet50 · 9.48% damage",
+            "filename": "panel_2.png",
+            "url": "/api/results/a163d8a74b7d4838b5ba4a2da7ea25db/images/panel_2.png"
+        },
+        {
+            "title": "U-Net ResNet34 · 9.55% damage",
+            "filename": "panel_3.png",
+            "url": "/api/results/a163d8a74b7d4838b5ba4a2da7ea25db/images/panel_3.png"
+        }
+    ],
+    "timings_ms": {
+        "Hoda EfficientNet Improved": 727.7,
+        "Joud CNN without Dropout": 61.11,
+        "Lama SIFT SVM": 155.65,
+        "YOLOv8n": 278.21,
+        "FCN-ResNet50": 1402.11,
+        "U-Net ResNet34": 406.53,
+        "Model Fusion": 12959.07,
+        "Feature Fusion": 732.02
+    },
+    "analysis_ms": 27946.61,
+    "cache_reused": true,
+    "errors": {}
+}

@@ -1,0 +1,46 @@
+/* MIRSAD HORIZONTAL FOOTER - FINAL */
+
+.mirsad-unified-footer {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 76px;
+    padding: 20px 5%;
+    background: #172733;
+    color: #ffffff;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.mirsad-footer-brand {
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.mirsad-footer-university {
+    font-size: 11px;
+    line-height: 1.6;
+    color: #BCCAD5;
+    text-align: right;
+}
+
+@media (max-width: 600px) {
+    .mirsad-unified-footer {
+        padding: 18px 5%;
+        gap: 12px;
+    }
+
+    .mirsad-footer-brand {
+        font-size: 15px;
+    }
+
+    .mirsad-footer-university {
+        font-size: 10px;
+    }
+}
